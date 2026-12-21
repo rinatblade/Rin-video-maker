@@ -1,0 +1,253 @@
+Бумага и объём|Гармошка|gl/Accordion|0 0 0 0|ffffff ffffff
+Бумага и объём|Перелистывание книги|gl/BookFlip|0 0 0 0|ffffff ffffff
+Бумага и объём|Обвал кирпичей|gl/BrickCollapse|0 0 0 0|ffffff ffffff
+Бумага и объём|Полёт бабочки|gl/ButterflyFlight|0 0 0 0|ffffff ffffff
+Бумага и объём|Раздача карт|gl/CardDeal|0 0 0 0|ffffff ffffff
+Бумага и объём|Живые карточки|gl/CardStunt|0 0 0 0|ffffff ffffff
+Бумага и объём|Смахнуть карту|gl/CardSwipe|0 0 0 0|ffffff ffffff
+Бумага и объём|На верёвке|gl/Clothesline|0 0 0 0|ffffff ffffff
+Бумага и объём|Упавшая монета|gl/CoinSettle|0 0 0 0|ffffff ffffff
+Бумага и объём|За уголок|gl/CornerPin|0 0 0 0|ffffff ffffff
+Бумага и объём|Скомканный лист|gl/Crumple|0 0 0 0|ffffff ffffff
+Бумага и объём|Куб с отражением|gl/Cube|0 0 0 0|ffffff ffffff
+Бумага и объём|Свиток|gl/CylinderRoll|0 0 0 0|ffffff ffffff
+Бумага и объём|Бублик|gl/Donut|0 0 0 0|ffffff ffffff
+Бумага и объём|Дверной проём|gl/Doorway|0 0 0 0|ffffff ffffff
+Бумага и объём|Домино|gl/DominoFall|0 0 0 0|ffffff ffffff
+Бумага и объём|Опрокидывание|gl/FallOver|0 0 0 0|ffffff ffffff
+Бумага и объём|Порхающий лист|gl/Flutter|0 0 0 0|ffffff ffffff
+Бумага и объём|Фольгированный шар|gl/FoilBalloon|0 0 0 0|ffffff ffffff
+Бумага и объём|Сгиб|gl/Fold|0 0 0 0|ffffff ffffff
+Бумага и объём|Воронка ткани|gl/Funnel|0 0 0 0|ffffff ffffff
+Бумага и объём|Галерея|gl/Gallery|0 0 0 0|ffffff ffffff
+Бумага и объём|Глобус|gl/Globe|0 0 0 0|ffffff ffffff
+Бумага и объём|Рубанок|gl/HandPlane|0 0 0 0|ffffff ffffff
+Бумага и объём|Складки ёлочкой|gl/HerringboneFold|0 0 0 0|ffffff ffffff
+Бумага и объём|Квадраты на петлях|gl/HingedSquares|0 0 0 0|ffffff ffffff
+Бумага и объём|Внутри куба|gl/InsideCube|0 0 0 0|ffffff ffffff
+Бумага и объём|Загиб страницы|gl/InvertedPageCurl|0 0 0 0|ffffff ffffff
+Бумага и объём|Воздушный змей|gl/Kite|0 0 0 0|ffffff ffffff
+Бумага и объём|Оригами|gl/PaperFold|0 0 0 0|ffffff ffffff
+Бумага и объём|Слои бумаги|gl/PaperLayers|0 0 0 0|ffffff ffffff
+Бумага и объём|Бумажный самолётик|gl/PaperPlane|0 0 0 0|ffffff ffffff
+Бумага и объём|Разрыв бумаги|gl/PaperTear|0 0 0 0|ffffff ffffff
+Бумага и объём|Приподнять ткань|gl/PinchLift|0 0 0 0|ffffff ffffff
+Бумага и объём|Кубик-головоломка|gl/PuzzleCube|0 0 0 0|ffffff ffffff
+Бумага и объём|Атласная лента|gl/RibbonTwist|0 0 0 0|ffffff ffffff
+Свет и огонь|Электрические дуги|gl/Arcing|0 0 0 0|ffffff ffffff
+Свет и огонь|Ультрафиолет|gl/BlackLight|0 0 0 0|ffffff ffffff
+Свет и огонь|Выбеливание|gl/Bleach|0 0 0 0|ffffff ffffff
+Свет и огонь|Свечение|gl/BloomDissolve|0 0 0 0|ffffff ffffff
+Свет и огонь|Прожжённая плёнка|gl/BurnThrough|0 0 0 0|ffffff ffffff
+Свет и огонь|Светлая мечта|gl/DreamyZoom|0 0 0 0|ffffff ffffff
+Свет и огонь|Языки пламени|gl/FlameJets|0 0 0 0|ffffff ffffff
+Свет и огонь|Огненная волна|gl/FlameWipe|0 0 0 0|ffffff ffffff
+Свет и огонь|Мягкая вспышка|gl/FlashFade|0 0 0 0|ffffff ffffff
+Свет и огонь|Блёстки|gl/GlitterDissolve|0 0 0 0|ffffff ffffff
+Свет и огонь|Золотой час|gl/GoldenHour|0 0 0 0|ffffff ffffff
+Свет и огонь|Молния-лестница|gl/JacobsLadder|0 0 0 0|ffffff ffffff
+Свет и огонь|Лазерный луч|gl/LaserClean|0 0 0 0|ffffff ffffff
+Свет и огонь|Блик объектива|gl/LensFlare|0 0 0 0|ffffff ffffff
+Свет и огонь|Узоры молнии|gl/LichtenbergBurn|0 0 0 0|ffffff ffffff
+Свет и огонь|Лучи света|gl/LightRays|0 0 0 0|ffffff ffffff
+Свет и огонь|Световые полосы|gl/LightStreaks|0 0 0 0|ffffff ffffff
+Свет и огонь|Луч прожектора|gl/LightWipe|0 0 0 0|ffffff ffffff
+Свет и огонь|Гроза|gl/LightningFlash|0 0 0 0|ffffff ffffff
+Свет и огонь|Разлом молнии|gl/LightningRift|0 0 0 0|ffffff ffffff
+Свет и огонь|Наступление ночи|gl/Nightfall|0 0 0 0|ffffff ffffff
+Свет и огонь|Пересвет|gl/Overexposure|0 0 0 0|ffffff ffffff
+Свет и огонь|Цветные прожекторы|gl/PrimaryLights|0 0 0 0|ffffff ffffff
+Свет и огонь|Искристый дождь|gl/SparkCurtain|0 0 0 0|ffffff ffffff
+Свет и огонь|Небесные фонарики|gl/SkyLanterns|0 0 0 0|ffffff ffffff
+Свет и огонь|Софит|gl/SpotlightWipe|0 0 0 0|ffffff ffffff
+Свет и огонь|Игра теней|gl/ShadowPlay|0 0 0 0|ffffff ffffff
+Свет и огонь|Световая щель|gl/SlitScan|0 0 0 0|ffffff ffffff
+Природа и погода|Розовые облака|gl/AirShow|0 0 0 0|ffffff ffffff
+Природа и погода|Цветение|gl/Blossom|0 0 0 0|ffffff ffffff
+Природа и погода|Пена шампанского|gl/Champagne|0 0 0 0|ffffff ffffff
+Природа и погода|Гряды облаков|gl/CloudBanks|0 0 0 0|ffffff ffffff
+Природа и погода|Нырок в облака|gl/CloudDive|0 0 0 0|ffffff ffffff
+Природа и погода|Запотевшее стекло|gl/Condensation|0 0 0 0|ffffff ffffff
+Природа и погода|Ледяной пар|gl/CryoJets|0 0 0 0|ffffff ffffff
+Природа и погода|Ливень|gl/Downburst|0 0 0 0|ffffff ffffff
+Природа и погода|Окатить водой|gl/Drench|0 0 0 0|ffffff ffffff
+Природа и погода|Морозный узор|gl/FrostWipe|0 0 0 0|ffffff ffffff
+Природа и погода|Ледяные папоротники|gl/IceFerns|0 0 0 0|ffffff ffffff
+Природа и погода|Большой лист|gl/LeafWipe|0 0 0 0|ffffff ffffff
+Природа и погода|Распустившийся цветок|gl/FlowerWipe|0 0 0 0|ffffff ffffff
+Природа и погода|Наполнение водой|gl/LiquidFill|0 0 0 0|ffffff ffffff
+Природа и погода|Порыв лепестков|gl/PetalGust|0 0 0 0|ffffff ffffff
+Природа и погода|Песок времени|gl/SandThrough|0 0 0 0|ffffff ffffff
+Природа и погода|Песчаная буря|gl/Sandblast|0 0 0 0|ffffff ffffff
+Природа и погода|Морской прибой|gl/ShoreWash|0 0 0 0|ffffff ffffff
+Природа и погода|Дым|gl/SmokeDissolve|0 0 0 0|ffffff ffffff
+Природа и погода|Снежки|gl/SnowballFight|0 0 0 0|ffffff ffffff
+Природа и погода|Снежинка|gl/Snowflake|0 0 0 0|ffffff ffffff
+Природа и погода|Капля|gl/WaterDrop|0 0 0 0|ffffff ffffff
+Природа и погода|Водопад|gl/WaterfallWipe|0 0 0 0|ffffff ffffff
+Природа и погода|Окно в воде|gl/WaterWindow|0 0 0 0|ffffff ffffff
+Природа и погода|Лужа под дождём|gl/RainPuddle|0 0 0 0|ffffff ffffff
+Природа и погода|Смерч|gl/Whirlwind|0 0 0 0|ffffff ffffff
+Природа и погода|Ветер|gl/Wind|0 0 0 0|ffffff ffffff
+Природа и погода|Испарение|gl/Vaporize|0 0 0 0|ffffff ffffff
+Природа и погода|Галактика|gl/GalacticYear|0 0 0 0|ffffff ffffff
+Природа и погода|Чёрная дыра|gl/AccretionDisk|0 0 0 0|ffffff ffffff
+Краски и жидкости|Бусины-капли|gl/BeadUp|0 0 0 0|ffffff ffffff
+Краски и жидкости|Мазок кисти|gl/BrushWipe|0 0 0 0|ffffff ffffff
+Краски и жидкости|Краски холи|gl/ColorPowder|0 0 0 0|ffffff ffffff
+Краски и жидкости|Цветовые поля|gl/ColorFields|0 0 0 0|ffffff ffffff
+Краски и жидкости|Разводы|gl/Curdle|0 0 0 0|ffffff ffffff
+Краски и жидкости|Плавный наплыв|gl/DirectionalWarp|0 0 0 0|ffffff ffffff
+Краски и жидкости|Чернильный отпечаток|gl/FoldedInk|0 0 0 0|ffffff ffffff
+Краски и жидкости|Расплывающиеся пятна|gl/GreaseSpots|0 0 0 0|ffffff ffffff
+Краски и жидкости|Отпечатки ладоней|gl/HandPrints|0 0 0 0|ffffff ffffff
+Краски и жидкости|Плавление плёнки|gl/HeatShrink|0 0 0 0|ffffff ffffff
+Краски и жидкости|Капля мёда|gl/HoneyDrip|0 0 0 0|ffffff ffffff
+Краски и жидкости|Чернила по бумаге|gl/InkBleed|0 0 0 0|ffffff ffffff
+Краски и жидкости|Лавовая лампа|gl/LavaLamp|0 0 0 0|ffffff ffffff
+Краски и жидкости|Таяние|gl/LuminanceMelt|0 0 0 0|ffffff ffffff
+Краски и жидкости|Мрамор эбру|gl/MarblingDissolve|0 0 0 0|ffffff ffffff
+Краски и жидкости|Восковые мелки|gl/MeltedCrayons|0 0 0 0|ffffff ffffff
+Краски и жидкости|Спиральное слияние|gl/Merger|0 0 0 0|ffffff ffffff
+Краски и жидкости|Лаковый мазок|gl/NailPolish|0 0 0 0|ffffff ffffff
+Краски и жидкости|Заливка краской|gl/PaintBucket|0 0 0 0|ffffff ffffff
+Краски и жидкости|Мыльная капля|gl/SoapDrop|0 0 0 0|ffffff ffffff
+Краски и жидкости|Мыльная плёнка|gl/SoapFilm|0 0 0 0|ffffff ffffff
+Краски и жидкости|Брызги краски|gl/SplatterWipe|0 0 0 0|ffffff ffffff
+Краски и жидкости|Цветные реки|gl/Streamgraph|0 0 0 0|ffffff ffffff
+Краски и жидкости|Акварель|gl/WatercolorDissolve|0 0 0 0|ffffff ffffff
+Краски и жидкости|Пропитка|gl/Soak|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Лепестки диафрагмы|gl/ApertureWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Стрела|gl/ArrowWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Атомы|gl/Atom|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Ленты навстречу|gl/BandWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Завитки волн|gl/BillowWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Бабочка-бант|gl/BowTie|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Коса|gl/Braid|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Круговой взрыв|gl/CircleBurst|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Ирис|gl/CircleIris|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Пузыри-круги|gl/CirclePacking|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Циферблат|gl/ClockWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Подъём занавеса|gl/CurtainRise|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Театральный занавес|gl/Curtains|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Дуга|gl/CurvedWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Узоры звука|gl/Cymatics|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Моргание|gl/EyeBlink|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Распахнутый овал|gl/Gape|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Золотая спираль|gl/GoldenSpiral|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Большое сердце|gl/HeartWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Лабиринт|gl/HilbertWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Замочная скважина|gl/KeyholeWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Плазменный шар|gl/PlasmaGlobe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Радар|gl/RadarSweep|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Вращающиеся кольца|gl/RingSpin|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Кольца|gl/RingsWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Зубцы|gl/SawtoothWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Удар клинка|gl/SlashSplit|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Линии скорости|gl/SpeedLines|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Спираль из центра|gl/SpiralWipe|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Ретро-дуги|gl/Supergraphic|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Золотая рыбка|gl/Swim|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Бархатный занавес|gl/Tableau|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Зонтик|gl/Umbrella|0 0 0 0|ffffff ffffff
+Фигуры и шторки|Пересечение кругов|gl/Venn|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Накрытие блоками|gl/BlockCover|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Коробочки|gl/BoxClose|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Мишени|gl/Bullseyes|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Картинки-клетки|gl/Captcha|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Живые клетки|gl/CellDissolve|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Комикс|gl/ComicPanels|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Кубизм|gl/CubistSplit|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Каскад дисков|gl/DiscCascade|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Пятнашки|gl/EmptySlot|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Эквалайзер|gl/EqualizerWipe|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Витражное стекло|gl/FacetedGlass|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Силовое поле|gl/ForceField|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Переворот сетки|gl/GridFlip|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Соты|gl/Honeycomb|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Мёд в сотах|gl/HoneycombFill|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Гиперболическая мозаика|gl/HyperbolicMosaic|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Складной ирис|gl/IrisFold|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Пазл вразлёт|gl/Jackhammer|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Журнальная сетка|gl/LayoutGrid|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Светодиодный экран|gl/LedWall|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Микроблоки|gl/MicroBrickCascade|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Осыпание камней|gl/OutlineCrumble|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Плитки Пенроуза|gl/PenroseWipe|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Живая сеть|gl/Physarum|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Призмы|gl/Prisms|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Пазл|gl/Puzzle|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Разбитое и собранное|gl/Reassemble|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Рифлёное стекло|gl/ReededGlass|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Пайетки|gl/SequinStroke|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Игровые барабаны|gl/SlotReels|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Деление плиток|gl/Subdivide|0 0 0 0|ffffff ffffff
+Мозаика и стекло|Нарезка на ленты|gl/Shred|0 0 0 0|ffffff ffffff
+Движение и зум|Песочные часы|gl/Bottleneck|0 0 0 0|ffffff ffffff
+Движение и зум|Отскок снизу|gl/Bounce|0 0 0 0|ffffff ffffff
+Движение и зум|Центрифуга|gl/Centrifuge|0 0 0 0|ffffff ffffff
+Движение и зум|Перетекание|gl/CrossWarp|0 0 0 0|ffffff ffffff
+Движение и зум|Коленвал|gl/Crankshaft|0 0 0 0|ffffff ffffff
+Движение и зум|Расфокус|gl/DefocusBlur|0 0 0 0|ffffff ffffff
+Движение и зум|Эхо-сдвиг|gl/EchoSlide|0 0 0 0|ffffff ffffff
+Движение и зум|Зеркальный поворот|gl/FalseReflection|0 0 0 0|ffffff ffffff
+Движение и зум|Рыбий глаз|gl/Fisheye|0 0 0 0|ffffff ffffff
+Движение и зум|Гравитационная линза|gl/GravityLens|0 0 0 0|ffffff ffffff
+Движение и зум|Выпуклое стекло|gl/LensPush|0 0 0 0|ffffff ffffff
+Движение и зум|Линза|gl/LensWipe|0 0 0 0|ffffff ffffff
+Движение и зум|Параллакс|gl/ParallaxPush|0 0 0 0|ffffff ffffff
+Движение и зум|Притяжение|gl/PointCharges|0 0 0 0|ffffff ffffff
+Движение и зум|Квадраты вразлёт|gl/Rebound|0 0 0 0|ffffff ffffff
+Движение и зум|Круги на воде|gl/Ripple|0 0 0 0|ffffff ffffff
+Движение и зум|Исчезающий поворот|gl/RotateScaleVanish|0 0 0 0|ffffff ffffff
+Движение и зум|Сальто|gl/Somersault|0 0 0 0|ffffff ffffff
+Движение и зум|Перетяжка|gl/SourceSink|0 0 0 0|ffffff ffffff
+Движение и зум|Мяч|gl/Sphere|0 0 0 0|ffffff ffffff
+Движение и зум|Юла|gl/SpinningTop|0 0 0 0|ffffff ffffff
+Движение и зум|Обмен местами|gl/Swap|0 0 0 0|ffffff ffffff
+Движение и зум|Водоворот|gl/Swirl|0 0 0 0|ffffff ffffff
+Движение и зум|Крутой вираж|gl/TangentMotionBlur|0 0 0 0|ffffff ffffff
+Движение и зум|Гиперпрыжок|gl/WarpSpeed|0 0 0 0|ffffff ffffff
+Движение и зум|Резкий поворот камеры|gl/WhipPan|0 0 0 0|ffffff ffffff
+Движение и зум|Кротовая нора|gl/Wormhole|0 0 0 0|ffffff ffffff
+Движение и зум|Уменьшающийся слайд|gl/Slides|0 0 0 0|ffffff ffffff
+Кино и фото|Проявка|gl/CrossProcess|0 0 0 0|ffffff ffffff
+Кино и фото|Привыкание глаз|gl/DarkAdapt|0 0 0 0|ffffff ffffff
+Кино и фото|Дуотон|gl/DuotoneFade|0 0 0 0|ffffff ffffff
+Кино и фото|Обморок|gl/Faint|0 0 0 0|ffffff ffffff
+Кино и фото|Плёночное растворение|gl/FilmDissolve|0 0 0 0|ffffff ffffff
+Кино и фото|Обратный отсчёт|gl/FilmLeader|0 0 0 0|ffffff ffffff
+Кино и фото|Киноплёнка|gl/FilmStrip|0 0 0 0|ffffff ffffff
+Кино и фото|Хлопушка|gl/Clapperboard|0 0 0 0|ffffff ffffff
+Кино и фото|Проявление снимка|gl/PhotoDevelop|0 0 0 0|ffffff ffffff
+Кино и фото|Ксерокс|gl/Photocopy|0 0 0 0|ffffff ffffff
+Кино и фото|Пуантилизм|gl/Pointillism|0 0 0 0|ffffff ffffff
+Кино и фото|Проектор|gl/ProjectorThrow|0 0 0 0|ffffff ffffff
+Кино и фото|Подиум|gl/Runway|0 0 0 0|ffffff ffffff
+Кино и фото|Карандашный набросок|gl/SketchDissolve|0 0 0 0|ffffff ffffff
+Кино и фото|Диапроектор|gl/SlideProjector|0 0 0 0|ffffff ffffff
+Кино и фото|Моментальное фото|gl/Snapshot|0 0 0 0|ffffff ffffff
+Кино и фото|Покадровая анимация|gl/StopMotion|0 0 0 0|ffffff ffffff
+Кино и фото|Стопка снимков|gl/StrobeToss|0 0 0 0|ffffff ffffff
+Кино и фото|Гризайль|gl/Grisaille|0 0 0 0|ffffff ffffff
+Кино и фото|Газетный растр|gl/Halftone|0 0 0 0|ffffff ffffff
+Кино и фото|Шелкография|gl/ScreenPrintWipe|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Стерео 3D|gl/Anaglyph|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Символы|gl/Ascii|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Битые байты|gl/BadBytes|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Чертёж|gl/Blueprint|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Загрузка|gl/Buffering|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Цифровой дождь|gl/CodeRain|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Матричная печать|gl/DotMatrix|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Светящиеся контуры|gl/EdgeGlow|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Сбой памяти|gl/GlitchMemories|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Смещение сигнала|gl/GlitchDisplace|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Голограмма|gl/Hologram|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Срыв развёртки|gl/HorizontalHold|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Сапёр|gl/Minesweeper|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Осциллограф|gl/Oscilloscope|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Датамош|gl/StripDatamoshGlitch|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Нет сигнала|gl/TvLostSignal|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Прокрутка кадра|gl/TvRoll|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Помехи|gl/TvStatic|0 0 0 0|ffffff ffffff
+Цифровые и ретро|Перемотка кассеты|gl/VhsTracking|0 0 0 0|ffffff ffffff

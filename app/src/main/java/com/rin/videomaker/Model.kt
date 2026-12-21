@@ -38,7 +38,8 @@ object Catalog {
             EffectDef(f[0], f[1], nums(f[2]), FloatArray(4) { p[it].toFloat() }, rgb(p[4]), l[0].toFloat(), rgb(l[1]))
         }
         fxMap = effects.associateBy { it.id }
-        transitions = c.assets.open("transitions.txt").bufferedReader().readLines().filter { it.isNotBlank() }.map { line ->
+        transitions = listOf("transitions.txt", "transitions_gl.txt").flatMap { c.assets.open(it).bufferedReader().readLines() }
+            .filter { it.isNotBlank() }.map { line ->
             val f = line.split("|")
             val col = f[4].split(" ")
             TransitionDef(f[0], f[1], f[2], nums(f[3]), rgb(col[0]), rgb(col[1]))

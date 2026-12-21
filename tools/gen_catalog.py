@@ -326,6 +326,7 @@ e("Природа","Заповедник",G_(s=1.3,c=1.1,v=.2))
 e("Природа","Листья на ветру",sp,LEAF,.3,.7,1.1,"5aa02c")
 e("Природа","Цветочный дождь",sp,PETAL,.9,.8,.8,"ff9ae0")
 
+exec(open(os.path.join(os.path.dirname(__file__), "effects_more.py"), encoding="utf-8").read())
 open(os.path.join(OUT, "effects.txt"), "w").write("\n".join(fx) + "\n")
 from collections import Counter
 print("transitions", len(tr), Counter(l.split('|')[0] for l in tr))

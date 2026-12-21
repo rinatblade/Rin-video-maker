@@ -94,11 +94,13 @@ class SelfTest {
     @Test
     fun a_catalogAndShaders() {
         Catalog.load(context)
-        assertTrue(Catalog.effects.size >= 200)
-        Catalog.transitions.groupBy { it.category }.forEach { assertTrue(it.key, it.value.size >= 40) }
+        assertTrue("effects ${Catalog.effects.size}", Catalog.effects.size >= 416)
+        assertTrue("transitions ${Catalog.transitions.size}", Catalog.transitions.size >= 368)
+        assertEquals("duplicate names", Catalog.transitions.size, Catalog.transitions.map { it.id }.toSet().size)
         val egl = Egl()
         val r = Renderer(context, 320, 180)
-        r.compileAll()
+        val failed = r.compileAll()
+        assertTrue("shaders rejected: ${failed.joinToString("\n")}", failed.isEmpty())
         val p = photoProject()
         for ((i, t) in Catalog.transitions.withIndex()) {
             p.clips[1].transition = t.id

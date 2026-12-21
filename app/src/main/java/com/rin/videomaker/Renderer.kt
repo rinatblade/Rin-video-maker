@@ -12,6 +12,7 @@ import android.opengl.GLUtils
 import android.text.Layout
 import android.text.StaticLayout
 import android.text.TextPaint
+import android.util.Log
 
 private const val VERTEX = """
 attribute vec2 aPos;
@@ -68,12 +69,27 @@ class Renderer(private val context: Context, private val width: Int, private val
             "oes" -> Program(VERTEX, COPY_OES)
             "blur" -> Program(VERTEX, BLUR)
             "fx" -> Program(VERTEX, asset("fx"))
-            else -> Program(VERTEX, asset("tr_common") + asset("tr_$key") + asset("tr_main"))
+            // transitions from gl-transitions are complete shaders of their own
+            else -> if (key.startsWith("gl/")) Program(VERTEX, asset(key))
+                else Program(VERTEX, asset("tr_common") + asset("tr_$key") + asset("tr_main"))
         }
     }
 
-    /** Compiles every shader; used by the self test. */
-    fun compileAll() = listOf("copy", "oes", "blur", "fx", "3d", "simple", "gradient", "beauty").forEach { program(it) }
+    private val broken = HashSet<String>()
+
+    /** A shader that a particular graphics chip rejects is replaced by a plain cross-fade. */
+    private fun transitionProgram(def: TransitionDef): Pair<Program, FloatArray> {
+        if (def.shader !in broken) {
+            try { return program(def.shader) to def.params }
+            catch (e: IllegalStateException) { Log.w("RinVM", "transition ${def.id}", e); broken.add(def.shader) }
+        }
+        return program("simple") to FloatArray(4)
+    }
+    /** Compiles every shader and returns the ones that failed; used by the self test. */
+    fun compileAll(): List<String> {
+        val keys = listOf("copy", "oes", "blur", "fx") + Catalog.transitions.map { it.shader }.distinct()
+        return keys.mapNotNull { k -> try { program(k); null } catch (e: IllegalStateException) { "$k: ${e.message}" } }
+    }
 
     private fun key(c: Clip) = if (c.isVideo) "v${c.id}" else "p${c.id}:${c.uri}"
 
@@ -205,12 +221,12 @@ class Renderer(private val context: Context, private val width: Int, private val
             val ta = drawClip(project, prev, tUs, a, fxA)
             val tb = drawClip(project, cur, tUs, b, fxB)
             toScreen()
-            val p = program(def.shader)
+            val (p, params) = transitionProgram(def)
             p.use(); p.matrix("uTex", IDENTITY)
             p.texture("uA", 0, ta); p.texture("uB", 1, tb)
             p.float("uProgress", (tUs - cur.startUs).toFloat() / cur.transUs)
             p.float("uRatio", width.toFloat() / height)
-            p.vec4("uParams", def.params)
+            p.vec4("uParams", params)
             p.vec3("uC1", def.c1); p.vec3("uC2", def.c2)
             p.draw()
         } else {

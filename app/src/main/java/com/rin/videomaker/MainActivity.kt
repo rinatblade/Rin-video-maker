@@ -172,6 +172,8 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
         return HorizontalScrollView(this).apply {
             isHorizontalScrollBarEnabled = false
             addView(row(*views.toTypedArray(), weight = false))
+            // keep the chosen section on screen after the panel is rebuilt
+            post { views.getOrNull(current)?.let { scrollTo((it.left - dp(40)).coerceAtLeast(0), 0) } }
         }
     }
 

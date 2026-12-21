@@ -50,4 +50,4 @@ jobs:
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "v1.0.${{ github.run_number }}" ci-out/Rin-video-maker.apk --title "Rin-video maker 1.0.${{ github.run_number }}" --notes "Готовый APK для Android 10 и новее."
+        run: gh release create "v1.1.${{ github.run_number }}" ci-out/Rin-video-maker.apk --title "Rin-video maker 1.1.${{ github.run_number }}" --notes "Готовый APK для Android 10 и новее."
