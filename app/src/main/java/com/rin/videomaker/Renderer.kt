@@ -89,7 +89,7 @@ class Renderer(private val context: Context, private val width: Int, private val
                 else Program(VERTEX, asset("tr_common") + asset("tr_$key") + asset("tr_main"))
         }
 
-    private val broken = HashSet<String>()
+    val broken = HashSet<String>()
 
     /** A shader that a particular graphics chip rejects is replaced by a plain cross-fade. */
     private fun transitionProgram(def: TransitionDef): Pair<Program, FloatArray> {
@@ -100,12 +100,6 @@ class Renderer(private val context: Context, private val width: Int, private val
         return program("simple") to FloatArray(4)
     }
     private fun fxKey(e: EffectDef) = "fx:${e.part[0].toInt()}:${e.light.toInt()}:${e.grade[8].toInt()}"
-
-    /** Compiles every shader and returns the ones that failed; used by the self test. */
-    fun compileAll(): List<String> {
-        val keys = listOf("copy", "oes", "blur") + Catalog.effects.map { fxKey(it) }.distinct() + Catalog.transitions.map { it.shader }.distinct()
-        return keys.mapNotNull { k -> try { program(k); null } catch (e: IllegalStateException) { "$k: ${e.message}" } }
-    }
 
     private fun key(c: Clip) = if (c.isVideo) "v${c.id}" else "p${c.id}:${c.uri}"
 

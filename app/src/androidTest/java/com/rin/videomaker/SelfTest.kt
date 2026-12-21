@@ -99,21 +99,25 @@ class SelfTest {
         assertEquals("duplicate names", Catalog.transitions.size, Catalog.transitions.map { it.id }.toSet().size)
         val egl = Egl()
         val r = Renderer(context, 160, 96)
-        val failed = r.compileAll()
-        assertTrue("shaders rejected: ${failed.joinToString("\n")}", failed.isEmpty())
         val p = photoProject()
+        p.clips[0].effect = ""
+        // drawing builds every shader, so each one is compiled and run exactly as in the app
         for ((i, t) in Catalog.transitions.withIndex()) {
             p.clips[1].transition = t.id
-            p.clips[0].effect = Catalog.effects[i % Catalog.effects.size].id
             r.draw(p, 1_500_000)
             GLES20.glFinish()
             assertEquals(t.id, GLES20.GL_NO_ERROR, GLES20.glGetError())
+            if (i % 50 == 0) Log.i("RinTest", "transition $i of ${Catalog.transitions.size}")
         }
-        for (e in Catalog.effects) {
+        assertTrue("rejected transitions: ${r.broken}", r.broken.isEmpty())
+        // effects that share a shader are drawn one after another
+        val effects = Catalog.effects.sortedBy { "${it.part[0]} ${it.light} ${it.grade[8]}" }
+        for ((i, e) in effects.withIndex()) {
             p.clips[0].effect = e.id
             r.draw(p, 500_000)
             GLES20.glFinish()
             assertEquals(e.id, GLES20.GL_NO_ERROR, GLES20.glGetError())
+            if (i % 50 == 0) Log.i("RinTest", "effect $i of ${effects.size}")
         }
         r.release()
         egl.release()
