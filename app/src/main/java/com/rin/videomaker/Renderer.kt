@@ -51,7 +51,7 @@ private val IDENTITY = floatArrayOf(1f, 0f, 0f, 0f, 0f, 1f, 0f, 0f, 0f, 0f, 1f, 
 
 /** Draws one frame of the project. The preview and the export both use this class. */
 class Renderer(private val context: Context, private val width: Int, private val height: Int) {
-    private val programs = HashMap<String, Program>()
+    private val programs = LinkedHashMap<String, Program>(48, 0.75f, true)   // least recently used first
     private val a = Fbo(width, height)
     private val b = Fbo(width, height)
     private val fxA = Fbo(width, height)
@@ -63,8 +63,19 @@ class Renderer(private val context: Context, private val width: Int, private val
 
     private fun asset(n: String) = context.assets.open("shaders/$n.glsl").bufferedReader().readText()
 
-    private fun program(key: String): Program = programs.getOrPut(key) {
-        when (key) {
+    /** Only the recently used shaders are kept: browsing hundreds of effects must not fill the memory. */
+    private fun program(key: String): Program {
+        programs[key]?.let { return it }
+        val made = build(key)
+        programs[key] = made
+        while (programs.size > 24) {
+            val oldest = programs.keys.first()
+            programs.remove(oldest)?.let { GLES20.glDeleteProgram(it.id) }
+        }
+        return made
+    }
+
+    private fun build(key: String): Program = when (key) {
             "copy" -> Program(VERTEX, COPY)
             "oes" -> Program(VERTEX, COPY_OES)
             "blur" -> Program(VERTEX, BLUR)
@@ -77,7 +88,6 @@ class Renderer(private val context: Context, private val width: Int, private val
             else if (key.startsWith("gl/")) Program(VERTEX, asset(key))
                 else Program(VERTEX, asset("tr_common") + asset("tr_$key") + asset("tr_main"))
         }
-    }
 
     private val broken = HashSet<String>()
 

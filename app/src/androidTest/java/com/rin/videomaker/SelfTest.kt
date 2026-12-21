@@ -98,7 +98,7 @@ class SelfTest {
         assertTrue("transitions ${Catalog.transitions.size}", Catalog.transitions.size >= 368)
         assertEquals("duplicate names", Catalog.transitions.size, Catalog.transitions.map { it.id }.toSet().size)
         val egl = Egl()
-        val r = Renderer(context, 320, 180)
+        val r = Renderer(context, 160, 96)
         val failed = r.compileAll()
         assertTrue("shaders rejected: ${failed.joinToString("\n")}", failed.isEmpty())
         val p = photoProject()
