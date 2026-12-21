@@ -68,9 +68,13 @@ class Renderer(private val context: Context, private val width: Int, private val
             "copy" -> Program(VERTEX, COPY)
             "oes" -> Program(VERTEX, COPY_OES)
             "blur" -> Program(VERTEX, BLUR)
-            "fx" -> Program(VERTEX, asset("fx"))
+            // one small program per combination of particles, overlay and filter
+            else -> if (key.startsWith("fx:")) {
+                val (part, light, mode) = key.substring(3).split(":")
+                Program(VERTEX, "#define PART $part\n#define LIGHT $light\n#define MODE $mode\n" + asset("fx"))
+            }
             // transitions from gl-transitions are complete shaders of their own
-            else -> if (key.startsWith("gl/")) Program(VERTEX, asset(key))
+            else if (key.startsWith("gl/")) Program(VERTEX, asset(key))
                 else Program(VERTEX, asset("tr_common") + asset("tr_$key") + asset("tr_main"))
         }
     }
@@ -85,9 +89,11 @@ class Renderer(private val context: Context, private val width: Int, private val
         }
         return program("simple") to FloatArray(4)
     }
+    private fun fxKey(e: EffectDef) = "fx:${e.part[0].toInt()}:${e.light.toInt()}:${e.grade[8].toInt()}"
+
     /** Compiles every shader and returns the ones that failed; used by the self test. */
     fun compileAll(): List<String> {
-        val keys = listOf("copy", "oes", "blur", "fx") + Catalog.transitions.map { it.shader }.distinct()
+        val keys = listOf("copy", "oes", "blur") + Catalog.effects.map { fxKey(it) }.distinct() + Catalog.transitions.map { it.shader }.distinct()
         return keys.mapNotNull { k -> try { program(k); null } catch (e: IllegalStateException) { "$k: ${e.message}" } }
     }
 
@@ -190,17 +196,15 @@ class Renderer(private val context: Context, private val width: Int, private val
 
         val e = Catalog.effect(c.effect) ?: return raw.texture
         fx.bind()
-        val p = program("fx")
+        val p = program(fxKey(e))
         p.use(); p.matrix("uTex", IDENTITY); p.texture("uA", 0, raw.texture)
         p.float("uTime", (tUs % 600_000_000L) / 1_000_000f)
         p.float("uRatio", width.toFloat() / height)
         p.float("uStrength", c.strength)
         p.vec4("uGrade1", e.grade, 0)
         p.vec4("uGrade2", e.grade, 4)
-        p.float("uMode", e.grade[8])
         p.vec4("uPart", e.part)
         p.vec3("uPColor", e.partColor)
-        p.float("uLight", e.light)
         p.vec3("uLColor", e.lightColor)
         p.draw()
         return fx.texture

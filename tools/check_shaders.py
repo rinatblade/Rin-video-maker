@@ -24,8 +24,9 @@ const items= mode==='tr'?tr:fx; const cols=8;
 const sheet=document.createElement('canvas'); sheet.width=cols*W; sheet.height=Math.ceil(items.length/cols)*(H+14); const sg=sheet.getContext('2d'); sg.fillStyle='#000'; sg.fillRect(0,0,sheet.width,sheet.height);
 items.forEach((it,i)=>{
  try{
-  const key= mode==='tr'?it[2]:'fx';
-  if(!cache[key]) cache[key]=prog(mode==='tr'? sh.tr_common+sh['tr_'+it[2]]+sh.tr_main : sh.fx);
+  const def= mode==='tr'?'':`#define PART ${Number(it[3].split(' ')[0])}\n#define LIGHT ${Number(it[4].split(' ')[0])}\n#define MODE ${Number(it[2].split(' ')[8])}\n`;
+  const key= mode==='tr'?it[2]:def;
+  if(!cache[key]) cache[key]=prog(mode==='tr'? sh.tr_common+sh['tr_'+it[2]]+sh.tr_main : def+sh.fx);
   const p=cache[key]; gl.useProgram(p); const u=n=>gl.getUniformLocation(p,n);
   const loc=gl.getAttribLocation(p,'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
   gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D,a); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D,b);

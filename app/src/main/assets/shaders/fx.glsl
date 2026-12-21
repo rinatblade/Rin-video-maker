@@ -10,10 +10,9 @@ uniform float uRatio;
 uniform float uStrength;
 uniform vec4 uGrade1;   // brightness, contrast, saturation, temperature
 uniform vec4 uGrade2;   // tint, vignette, grain, fade
-uniform float uMode;    // colour filter
+// PART, LIGHT and MODE are #defined for each variant, so only the needed code is compiled
 uniform vec4 uPart;     // type, density, size, speed
 uniform vec3 uPColor;
-uniform float uLight;
 uniform vec3 uLColor;
 #define PI 3.14159265359
 float hash(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
@@ -62,7 +61,7 @@ vec4 sprite(int t, vec2 q, float rnd, float tm){
   return vec4(0);
 }
 vec3 particles(vec3 col, vec2 uv){
-  int t=int(uPart.x+0.5);
+  int t=PART;
   if(t==0) return col;
   vec2 q=vec2(uv.x*uRatio,uv.y);
   if(t==2){
@@ -106,7 +105,7 @@ vec3 particles(vec3 col, vec2 uv){
   return col;
 }
 vec3 lights(vec3 col, vec2 uv){
-  int t=int(uLight+0.5);
+  int t=LIGHT;
   if(t==0) return col;
   vec2 c=uv-0.5; vec2 q=vec2(uv.x*uRatio,uv.y);
   if(t==1){ float a=fbm(q*1.6+vec2(uTime*0.25,0.0)); float k=smoothstep(0.42,0.8,a)*smoothstep(0.1,0.7,length(c)); return 1.0-(1.0-col)*(1.0-uLColor*k*0.9); }
@@ -203,13 +202,13 @@ vec3 style(int m, vec2 uv, vec3 col){
 }
 void main(){
   vec2 uv=vUv;
-  if(int(uLight+0.5)==10) uv.x+=sin(uv.y*70.0+uTime*5.0)*0.0018*uStrength;
-  if(int(uLight+0.5)==5) uv.x+=(noise(vec2(uv.y*40.0,uTime*9.0))-0.5)*0.006*uStrength;
+  if(LIGHT==10) uv.x+=sin(uv.y*70.0+uTime*5.0)*0.0018*uStrength;
+  if(LIGHT==5) uv.x+=(noise(vec2(uv.y*40.0,uTime*9.0))-0.5)*0.006*uStrength;
   vec3 src=texture2D(uA,uv).rgb;
-  int m=int(uMode+0.5);
+  int m=MODE;
   if(m>=8) uv=warp(m,uv);
   vec3 col=texture2D(uA,uv).rgb;
-  if(int(uLight+0.5)==5){ col.r=texture2D(uA,uv+vec2(0.004,0)).r; col.b=texture2D(uA,uv-vec2(0.004,0)).b; }
+  if(LIGHT==5){ col.r=texture2D(uA,uv+vec2(0.004,0)).r; col.b=texture2D(uA,uv-vec2(0.004,0)).b; }
   float lum=dot(col,vec3(0.299,0.587,0.114));
   if(m==1) col=vec3(lum);
   else if(m==2) col=vec3(lum)*vec3(1.15,0.98,0.76)+vec3(0.03,0.01,0.0);
@@ -230,7 +229,7 @@ void main(){
   col*=1.0-uGrade2.y*smoothstep(0.25,0.75,length(cc));
   if(uGrade2.z>0.0) col+=(hash(floor(vUv*vec2(uRatio,1.0)*720.0)+fract(uTime)*71.0)-0.5)*uGrade2.z;
   col=clamp(col,0.0,1.0);
-  if(int(uLight+0.5)==35) col=drops(uv,col);
+  if(LIGHT==35) col=drops(uv,col);
   col=lights(col,vUv);
   col=particles(col,vUv);
   gl_FragColor=vec4(mix(src,clamp(col,0.0,1.0),uStrength),1.0);
