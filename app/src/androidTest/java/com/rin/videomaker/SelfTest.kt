@@ -106,11 +106,13 @@ class SelfTest {
             p.clips[1].transition = t.id
             p.clips[0].effect = Catalog.effects[i % Catalog.effects.size].id
             r.draw(p, 1_500_000)
+            GLES20.glFinish()
             assertEquals(t.id, GLES20.GL_NO_ERROR, GLES20.glGetError())
         }
         for (e in Catalog.effects) {
             p.clips[0].effect = e.id
             r.draw(p, 500_000)
+            GLES20.glFinish()
             assertEquals(e.id, GLES20.GL_NO_ERROR, GLES20.glGetError())
         }
         r.release()
@@ -226,7 +228,19 @@ class SelfTest {
         Catalog.load(context)
         val p = photoProject()
         p.save(context)
+        val started = System.currentTimeMillis()
+        // if the screen is slow to appear, record what the main thread is busy with
+        val watch = Thread {
+            try {
+                repeat(8) {
+                    Thread.sleep(5000)
+                    Log.i("RinTest", "main thread: " + android.os.Looper.getMainLooper().thread.stackTrace.take(14).joinToString(" < "))
+                }
+            } catch (e: InterruptedException) { }
+        }.apply { start() }
         val activity = inst.startActivitySync(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        watch.interrupt()
+        Log.i("RinTest", "screen opened in ${System.currentTimeMillis() - started} ms")
         fun click(text: String) {
             inst.runOnMainSync { (find(activity.window.decorView, text) ?: findDialogButton(text)).performClick() }
             inst.waitForIdleSync()
