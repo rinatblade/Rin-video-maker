@@ -104,8 +104,11 @@ class SelfTest {
         // drawing builds every shader, so each one is compiled and run exactly as in the app
         for ((i, t) in Catalog.transitions.withIndex()) {
             p.clips[1].transition = t.id
+            val t0 = System.currentTimeMillis()
+            Log.i("RinTest", "T $i ${t.id}")
             r.draw(p, 1_500_000)
             GLES20.glFinish()
+            Log.i("RinTest", "T $i done ${System.currentTimeMillis() - t0} ms")
             assertEquals(t.id, GLES20.GL_NO_ERROR, GLES20.glGetError())
             if (i % 50 == 0) Log.i("RinTest", "transition $i of ${Catalog.transitions.size}")
         }
