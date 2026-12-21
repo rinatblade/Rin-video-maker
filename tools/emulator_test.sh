@@ -6,7 +6,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk || exit 1
 adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk || exit 1
 adb shell pm grant com.rin.videomaker android.permission.POST_NOTIFICATIONS
 adb shell am instrument -w com.rin.videomaker.test/androidx.test.runner.AndroidJUnitRunner | tee ci-out/test.txt
-for n in 1_main 2_transitions 3_effects 4_export 5_style; do
+for n in 1_main 2_transitions 3_effects 4_export 5_style 6_progress 7_done; do
   adb exec-out run-as com.rin.videomaker cat files/shot_$n.png > ci-out/shot_$n.png
 done
 adb logcat -d | grep -E "RinVM|RinTest|AndroidRuntime" | tail -400 > ci-out/logcat.txt

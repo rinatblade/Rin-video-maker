@@ -303,7 +303,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
         for ((i, c) in project.clips.withIndex()) {
             if (i > 0) strip.addView(button(if (c.transition.isEmpty()) "│" else "⇄", c.transition.isNotEmpty(), 12f) {
                 selected = i; tab = 1; refresh(); previewClip(i)
-            }, LinearLayout.LayoutParams(dp(30), dp(34)))
+            }.apply { setPadding(0, 0, 0, 0) }, LinearLayout.LayoutParams(dp(30), dp(34)))
             val cell = FrameLayout(this).apply {
                 background = shape(theme.panel, if (i == selected) theme.accent else theme.line, 8)
                 setPadding(dp(3), dp(3), dp(3), dp(3))
@@ -616,7 +616,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
             val rates = listOf(60, 50, 30, 25, 24, 15)
             choice("Кадров в секунду", rates.map { "$it" }, rates.indexOf(fps)) { fps = rates[it] }
             choice("Формат файла", listOf("MP4 H.264", "MP4 H.265"), if (hevc) 1 else 0) { hevc = it == 1 }
-            choice("Качество", listOf("Максимальное", "Экономное"), if (maxQ) 0 else 1) { maxQ = it == 0 }
+            choice("Качество", listOf("Максимум", "Экономно"), if (maxQ) 0 else 1) { maxQ = it == 0 }
             val set = ExportSettings(side, fps, hevc, maxQ)
             val (w, h) = ExportMath.size(project, side)
             val mb = (ExportMath.bitrate(w, h, fps, set) + 320_000.0) / 8 * project.durationUs() / 1e6 / 1e6

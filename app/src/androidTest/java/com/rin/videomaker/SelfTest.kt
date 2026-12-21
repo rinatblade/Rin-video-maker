@@ -5,8 +5,11 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import android.media.MediaCodec
 import android.media.MediaExtractor
 import android.media.MediaFormat
+import android.media.MediaMetadataRetriever
+import android.media.MediaMuxer
 import android.net.Uri
 import android.opengl.GLES20
 import android.util.Log
@@ -137,10 +140,77 @@ class SelfTest {
         context.contentResolver.delete(second, null, null)
     }
 
+    /** A portrait phone video is stored sideways with a rotation flag; it must come out upright. */
+    @Test
+    fun d_rotatedVideoAndPhotoStayUpright() {
+        Catalog.load(context)
+        // left half red, right half blue
+        val b = Bitmap.createBitmap(848, 480, Bitmap.Config.ARGB_8888)
+        val c = Canvas(b)
+        c.drawColor(Color.BLUE)
+        c.drawRect(0f, 0f, 424f, 480f, Paint().apply { color = Color.RED })
+        val png = File(context.filesDir, "halves.png")
+        png.outputStream().use { b.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        val photo = Importer.clip(context, Uri.fromFile(png))!!.apply { id = 1; photoMs = 1000; motion = false }
+        val flat = export(Project().apply { clips.add(photo) })
+        frame(flat).let {
+            assertTrue("photo left", isRed(it.getPixel(it.width / 4, it.height / 2)))
+            assertTrue("photo right", isBlue(it.getPixel(it.width * 3 / 4, it.height / 2)))
+        }
+
+        val turned = File(context.filesDir, "turned.mp4")
+        val ex = MediaExtractor().apply { setDataSource(context, flat, null) }
+        val mux = MediaMuxer(turned.path, MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4)
+        val video = (0 until ex.trackCount).first { ex.getTrackFormat(it).getString(MediaFormat.KEY_MIME)!!.startsWith("video/") }
+        ex.selectTrack(video)
+        val out = mux.addTrack(ex.getTrackFormat(video))
+        mux.setOrientationHint(90)
+        mux.start()
+        val buf = ByteBuffer.allocate(4 * 1024 * 1024)
+        val info = MediaCodec.BufferInfo()
+        while (true) {
+            val n = ex.readSampleData(buf, 0)
+            if (n < 0) break
+            info.set(0, n, ex.sampleTime, if (ex.sampleFlags and MediaExtractor.SAMPLE_FLAG_SYNC != 0) MediaCodec.BUFFER_FLAG_KEY_FRAME else 0)
+            mux.writeSampleData(out, buf, info)
+            ex.advance()
+        }
+        mux.stop(); mux.release(); ex.release()
+
+        val clip = Importer.clip(context, Uri.fromFile(turned))!!.apply { id = 1 }
+        assertEquals(90, clip.rotation)
+        val result = export(Project().apply { clips.add(clip); aspect = 1 })
+        frame(result).let {
+            // turned clockwise by 90 degrees: the left half is now on top
+            assertTrue("video top", isRed(it.getPixel(it.width / 2, it.height / 4)))
+            assertTrue("video bottom", isBlue(it.getPixel(it.width / 2, it.height * 3 / 4)))
+        }
+        context.contentResolver.delete(flat, null, null)
+        context.contentResolver.delete(result, null, null)
+    }
+
+    private fun isRed(p: Int) = Color.red(p) > 170 && Color.blue(p) < 90
+    private fun isBlue(p: Int) = Color.blue(p) > 170 && Color.red(p) < 90
+
+    private fun frame(uri: Uri): Bitmap {
+        val r = MediaMetadataRetriever()
+        r.setDataSource(context, uri)
+        val f = r.getFrameAtTime(500_000, MediaMetadataRetriever.OPTION_CLOSEST)!!
+        r.release()
+        return f
+    }
+
     private fun find(v: View, text: String): View? {
         if (v is TextView && v.text.toString().startsWith(text)) return v
         if (v is ViewGroup) for (i in 0 until v.childCount) find(v.getChildAt(i), text)?.let { return it }
         return null
+    }
+
+    private fun findDialogButton(text: String): View {
+        val global = Class.forName("android.view.inspector.WindowInspector")
+        @Suppress("UNCHECKED_CAST")
+        val views = global.getMethod("getGlobalWindowViews").invoke(null) as List<View>
+        return views.asReversed().firstNotNullOf { find(it, text) }
     }
 
     private fun shot(name: String) {
@@ -156,7 +226,7 @@ class SelfTest {
         p.save(context)
         val activity = inst.startActivitySync(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         fun click(text: String) {
-            inst.runOnMainSync { find(activity.window.decorView, text)!!.performClick() }
+            inst.runOnMainSync { (find(activity.window.decorView, text) ?: findDialogButton(text)).performClick() }
             inst.waitForIdleSync()
         }
         Thread.sleep(3000)
@@ -165,7 +235,16 @@ class SelfTest {
         click("Эффекты"); click("Метель"); shot("3_effects")
         click("▶"); Thread.sleep(1000)
         click("Сохранить видео"); shot("4_export")
-        inst.sendKeyDownUpSync(android.view.KeyEvent.KEYCODE_BACK)
+        // save through the real button and the background service
+        inst.runOnMainSync { findDialogButton("Создать видео").performClick() }
+        Thread.sleep(3000)
+        shot("6_progress")
+        var waited = 0
+        while (ExportState.running && waited++ < 600) Thread.sleep(500)
+        assertTrue("service export failed: ${ExportState.message}", ExportState.result != null)
+        shot("7_done")
+        context.contentResolver.delete(ExportState.result!!, null, null)
+        click("Закрыть")
         click("Стиль"); shot("5_style")
         activity.finish()
     }
