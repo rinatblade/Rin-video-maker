@@ -114,13 +114,15 @@ class SelfTest {
         }
         assertTrue("rejected transitions: ${r.broken}", r.broken.isEmpty())
         // effects that share a shader are drawn one after another
-        val effects = Catalog.effects.sortedBy { "${it.part[0]} ${it.light} ${it.grade[8]}" }
+        // the shader is specialised per (particle, light, mode); the rest are uniforms, so one effect per variant
+        val effects = Catalog.effects.distinctBy { "${it.part[0]} ${it.light} ${it.grade[8]}" }
+        Log.i("RinTest", "effect variants: ${effects.size}")
         for ((i, e) in effects.withIndex()) {
             p.clips[0].effect = e.id
             r.draw(p, 500_000)
             GLES20.glFinish()
             assertEquals(e.id, GLES20.GL_NO_ERROR, GLES20.glGetError())
-            if (i % 50 == 0) Log.i("RinTest", "effect $i of ${effects.size}")
+            Log.i("RinTest", "effect $i ${e.id} of ${effects.size}")
         }
         r.release()
         egl.release()

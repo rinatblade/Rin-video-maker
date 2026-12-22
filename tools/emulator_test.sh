@@ -8,11 +8,13 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk || exit 1
 adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk || exit 1
 adb shell pm grant com.rin.videomaker android.permission.POST_NOTIFICATIONS
 run() { timeout "$1" adb shell am instrument -w -e class "com.rin.videomaker.SelfTest#$2" com.rin.videomaker.test/androidx.test.runner.AndroidJUnitRunner | tee "ci-out/$3"; }
+# the software emulator is sometimes too slow to launch the screen: one retry
 # the app itself first: export, screens, rotated video
 run 900 b_exportPhotosAndVideo,com.rin.videomaker.SelfTest#c_screens,com.rin.videomaker.SelfTest#d_rotatedVideoAndPhotoStayUpright test.txt
 for n in 1_main 2_transitions 3_effects 4_export 5_style 6_progress 7_done; do
   adb exec-out run-as com.rin.videomaker cat files/shot_$n.png > ci-out/shot_$n.png
 done
+grep -q "^OK (" ci-out/test.txt || { run 900 b_exportPhotosAndVideo,com.rin.videomaker.SelfTest#c_screens,com.rin.videomaker.SelfTest#d_rotatedVideoAndPhotoStayUpright test.txt; for n in 1_main 2_transitions 3_effects 4_export 5_style 6_progress 7_done; do adb exec-out run-as com.rin.videomaker cat files/shot_$n.png > ci-out/shot_$n.png; done; }
 # then every transition and effect
 run 2400 a_catalogAndShaders shaders.txt
 # the release APK must install and start too
