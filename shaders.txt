@@ -1,0 +1,8 @@
+
+com.rin.videomaker.SelfTest:.
+
+Time: 1,151.436
+
+OK (1 test)
+
+

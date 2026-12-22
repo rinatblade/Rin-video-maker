@@ -1,0 +1,150 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkReleaseDuplicateClasses
+> Task :app:buildKotlinToolingMetadata
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:checkReleaseAarMetadata
+> Task :app:generateReleaseResValues
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:mergeReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:parseReleaseLocalResources
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:javaPreCompileRelease
+> Task :app:desugarReleaseFileDependencies
+> Task :app:mergeReleaseStartupProfile
+> Task :app:processReleaseManifestForPackage
+> Task :app:mergeReleaseArtProfile
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:processReleaseResources
+> Task :app:mergeReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:optimizeReleaseResources
+> Task :app:mergeExtDexRelease
+> Task :app:collectReleaseDependencies
+> Task :app:compressReleaseAssets
+> Task :app:sdkReleaseDependencyData
+> Task :app:validateSigningRelease
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:mergeDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:processDebugResources
+> Task :app:desugarDebugFileDependencies
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeDebugStartupProfile
+> Task :app:compressDebugAssets
+> Task :app:mergeLibDexDebug
+> Task :app:mergeExtDexDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:generateDebugAndroidTestResValues
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:generateDebugAndroidTestResources
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:processDebugAndroidTestManifest
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:mergeDebugAndroidTestShaders
+> Task :app:compileDebugAndroidTestShaders NO-SOURCE
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:processDebugAndroidTestResources
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/ExportService.kt:30:55 The expression is unused
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Exporter.kt:215:30 Unnecessary non-null assertion (!!) on a non-null receiver of type Mixer
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Gl.kt:120:13 Unsafe use of a nullable receiver of type FloatBuffer?
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Gl.kt:120:24 Unsafe use of a nullable receiver of type FloatBuffer?
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/MainActivity.kt:419:33 Parameter 'c' is never used
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/MainActivity.kt:623:101 No cast needed
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Themes.kt:48:14 Parameter 'density' is never used
+
+> Task :app:compileReleaseKotlin
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/ExportService.kt:30:55 The expression is unused
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Exporter.kt:215:30 Unnecessary non-null assertion (!!) on a non-null receiver of type Mixer
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Gl.kt:120:13 Unsafe use of a nullable receiver of type FloatBuffer?
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Gl.kt:120:24 Unsafe use of a nullable receiver of type FloatBuffer?
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/MainActivity.kt:419:33 Parameter 'c' is never used
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/MainActivity.kt:623:101 No cast needed
+w: file:///home/runner/work/Rin-video-maker/Rin-video-maker/app/src/main/java/com/rin/videomaker/Themes.kt:48:14 Parameter 'density' is never used
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:compileReleaseJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderRelease
+> Task :app:mergeReleaseGlobalSynthetics
+> Task :app:processReleaseJavaRes
+> Task :app:mergeReleaseJavaResource
+> Task :app:mergeDexRelease
+> Task :app:dexBuilderDebug
+> Task :app:compileReleaseArtProfile
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:mergeDebugJavaResource
+> Task :app:mergeProjectDexDebug
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeDebugAndroidTestGlobalSynthetics
+> Task :app:processDebugAndroidTestJavaRes
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:assembleDebugAndroidTest
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797945655623.json
+
+BUILD SUCCESSFUL in 39s
+102 actionable tasks: 102 executed

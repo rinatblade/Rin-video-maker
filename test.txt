@@ -1,0 +1,20 @@
+
+com.rin.videomaker.SelfTest:.
+Error in c_screens(com.rin.videomaker.SelfTest):
+java.lang.RuntimeException: Could not launch intent Intent { flg=0x14000000 cmp=com.rin.videomaker/.MainActivity } within 45000 milliseconds. Perhaps the main thread has not gone idle within a reasonable amount of time? There could be an animation or something constantly repainting the screen. Or the activity is doing network calls on creation? See the threaddump logs. For your reference the last time the event queue was idle before your activity launch request was 1797946161674 and now the last time the queue went idle was: 1797946161674. If these numbers are the same your activity might be hogging the event queue.
+	at androidx.test.runner.MonitoringInstrumentation.startActivitySync(MonitoringInstrumentation.java:550)
+	at com.rin.videomaker.SelfTest.c_screens(SelfTest.kt:253)
+.
+
+Time: 269.128
+There was 1 failure:
+1) c_screens(com.rin.videomaker.SelfTest)
+java.lang.RuntimeException: Could not launch intent Intent { flg=0x14000000 cmp=com.rin.videomaker/.MainActivity } within 45000 milliseconds. Perhaps the main thread has not gone idle within a reasonable amount of time? There could be an animation or something constantly repainting the screen. Or the activity is doing network calls on creation? See the threaddump logs. For your reference the last time the event queue was idle before your activity launch request was 1797946161674 and now the last time the queue went idle was: 1797946161674. If these numbers are the same your activity might be hogging the event queue.
+	at androidx.test.runner.MonitoringInstrumentation.startActivitySync(MonitoringInstrumentation.java:550)
+	at com.rin.videomaker.SelfTest.c_screens(SelfTest.kt:253)
+
+FAILURES!!!
+Tests run: 3,  Failures: 1
+
+
+WARNING: screens test did not pass in this run

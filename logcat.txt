@@ -1,0 +1,1112 @@
+--------- beginning of main
+12-22 13:23:16.261 I/RinVM   ( 3614): export start: ExportSettings(shortSide=480, fps=24, hevc=false, maxQuality=true, tv=true), clips=2, duration=3000 ms, 1600x900p, 900x1600p
+12-22 13:23:16.340 I/RinVM   ( 3614): encoder c2.android.avc.encoder 848x480@24 video/avc 6367 kbit/s High profile
+12-22 13:24:46.486 I/RinVM   ( 3614): export done
+12-22 13:24:46.486 I/RinVM   ( 3614): Файл: content://media/external_primary/video/media/1000000017
+12-22 13:24:46.486 I/RinVM   ( 3614): Контейнер: ошибка чтения: open failed: ENOENT (No such file or directory)
+12-22 13:24:46.486 I/RinVM   ( 3614): НЕ УДАЛОСЬ РАЗОБРАТЬ ФАЙЛ: java.io.IOException: Failed to instantiate extractor.
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at android.media.MediaExtractor.nativeSetDataSource(Native Method)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at android.media.MediaExtractor.setDataSource(MediaExtractor.java:173)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at android.media.MediaExtractor.setDataSource(MediaExtractor.java:141)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at com.rin.videomaker.Diag.analyze(Diag.kt:111)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at com.rin.videomaker.Exporter.run(Exporter.kt:255)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at com.rin.videomaker.SelfTest.export(SelfTest.kt:85)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at com.rin.videomaker.SelfTest.b_exportPhotosAndVideo(SelfTest.kt:137)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at java.lang.reflect.Method.invoke(Native Method)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:67)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:58)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:446)
+12-22 13:24:46.486 I/RinVM   ( 3614): 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2402)
+12-22 13:24:46.486 I/RinVM   ( 3614): 
+12-22 13:24:46.524 I/RinTest ( 3614): diag: Файл: content://media/external_primary/video/media/1000000017
+12-22 13:24:46.524 I/RinTest ( 3614): Контейнер: ошибка чтения: open failed: ENOENT (No such file or directory)
+12-22 13:24:46.524 I/RinTest ( 3614): НЕ УДАЛОСЬ РАЗОБРАТЬ ФАЙЛ: java.io.IOException: Failed to instantiate extractor.
+12-22 13:24:46.524 I/RinTest ( 3614): 	at android.media.MediaExtractor.nativeSetDataSource(Native Method)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at android.media.MediaExtractor.setDataSource(MediaExtractor.java:173)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at android.media.MediaExtractor.setDataSource(MediaExtractor.java:141)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at com.rin.videomaker.Diag.analyze(Diag.kt:111)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at com.rin.videomaker.SelfTest.export(SelfTest.kt:86)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at com.rin.videomaker.SelfTest.b_exportPhotosAndVideo(SelfTest.kt:137)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at java.lang.reflect.Method.invoke(Native Method)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:67)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:58)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:446)
+12-22 13:24:46.524 I/RinTest ( 3614): 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2402)
+12-22 13:24:46.524 I/RinTest ( 3614): 
+12-22 13:24:47.236 I/RinVM   ( 3614): app started, Google sdk_gphone64_x86_64, Android 34
+12-22 13:24:52.590 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:24:57.590 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:25:02.591 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:25:07.594 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:25:12.595 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:25:17.596 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:25:22.597 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:25:27.598 I/RinTest ( 3614): main thread: android.graphics.HardwareRenderer.nSetStopped(Native Method) < android.graphics.HardwareRenderer.setStopped(HardwareRenderer.java:525) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4676) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958) < android.os.Handler.dispatchMessage(Handler.java:99) < android.os.Looper.loopOnce(Looper.java:205)
+12-22 13:27:28.317 I/RinVM   ( 3614): export start: ExportSettings(shortSide=480, fps=24, hevc=false, maxQuality=true, tv=true), clips=1, duration=1000 ms, 848x480p
+12-22 13:27:28.543 I/RinVM   ( 3614): encoder c2.android.avc.encoder 848x480@24 video/avc 6367 kbit/s High profile
+12-22 13:27:30.737 I/RinVM   ( 3614): export done
+12-22 13:27:30.737 I/RinVM   ( 3614): Файл: content://media/external_primary/video/media/1000000021
+12-22 13:27:30.737 I/RinVM   ( 3614): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42545) 
+12-22 13:27:30.737 I/RinVM   ( 3614): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:27:30.737 I/RinVM   ( 3614): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=848, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=480, width=848, color-range=2, max-input-size=2997, frame-rate=24, height=480, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:27:30.737 I/RinVM   ( 3614):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:27:30.737 I/RinVM   ( 3614):   профиль=65536 уровень=4096
+12-22 13:27:30.737 I/RinVM   ( 3614): Длительность 1000 мс, 848×480, поворот 0, битрейт 366088
+12-22 13:27:30.737 I/RinVM   ( 3614): Первый кадр читается: true
+12-22 13:27:30.737 I/RinVM   ( 3614): Размер: 44 КБ
+12-22 13:27:30.953 I/RinTest ( 3614): diag: Файл: content://media/external_primary/video/media/1000000021
+12-22 13:27:30.953 I/RinTest ( 3614): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42545) 
+12-22 13:27:30.953 I/RinTest ( 3614): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:27:30.953 I/RinTest ( 3614): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=848, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=480, width=848, color-range=2, max-input-size=2997, frame-rate=24, height=480, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:27:30.953 I/RinTest ( 3614):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:27:30.953 I/RinTest ( 3614):   профиль=65536 уровень=4096
+12-22 13:27:30.953 I/RinTest ( 3614): Длительность 1000 мс, 848×480, поворот 0, битрейт 366088
+12-22 13:27:30.953 I/RinTest ( 3614): Первый кадр читается: true
+12-22 13:27:30.953 I/RinTest ( 3614): Размер: 44 КБ
+12-22 13:27:30.961 I/RinTest ( 3614): export 848×480, 24 кадр/с, H.264
+12-22 13:27:30.961 I/RinTest ( 3614): Файл: Movies/Rin-video maker/Rin_20261222_132728.mp4 in 2644 ms, 1000000 us, 848x480
+12-22 13:27:31.249 I/RinVM   ( 3614): export start: ExportSettings(shortSide=480, fps=24, hevc=false, maxQuality=true, tv=true), clips=1, duration=1000 ms, 848x480v
+12-22 13:27:31.283 I/RinVM   ( 3614): encoder c2.android.avc.encoder 480x848@24 video/avc 6367 kbit/s High profile
+12-22 13:27:32.862 I/RinVM   ( 3614): export done
+12-22 13:27:32.862 I/RinVM   ( 3614): Файл: content://media/external_primary/video/media/1000000022
+12-22 13:27:32.862 I/RinVM   ( 3614): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42484) 
+12-22 13:27:32.862 I/RinVM   ( 3614): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:27:32.862 I/RinVM   ( 3614): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=480, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=848, width=480, color-range=2, max-input-size=2936, frame-rate=24, height=848, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:27:32.862 I/RinVM   ( 3614):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:27:32.862 I/RinVM   ( 3614):   профиль=65536 уровень=4096
+12-22 13:27:32.862 I/RinVM   ( 3614): Длительность 1000 мс, 480×848, поворот 0, битрейт 365600
+12-22 13:27:32.862 I/RinVM   ( 3614): Первый кадр читается: true
+12-22 13:27:32.862 I/RinVM   ( 3614): Размер: 44 КБ
+12-22 13:27:33.077 I/RinTest ( 3614): diag: Файл: content://media/external_primary/video/media/1000000022
+12-22 13:27:33.077 I/RinTest ( 3614): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42484) 
+12-22 13:27:33.077 I/RinTest ( 3614): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:27:33.077 I/RinTest ( 3614): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=480, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=848, width=480, color-range=2, max-input-size=2936, frame-rate=24, height=848, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:27:33.077 I/RinTest ( 3614):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:27:33.077 I/RinTest ( 3614):   профиль=65536 уровень=4096
+12-22 13:27:33.077 I/RinTest ( 3614): Длительность 1000 мс, 480×848, поворот 0, битрейт 365600
+12-22 13:27:33.077 I/RinTest ( 3614): Первый кадр читается: true
+12-22 13:27:33.077 I/RinTest ( 3614): Размер: 44 КБ
+12-22 13:27:33.089 I/RinTest ( 3614): export 480×848, 24 кадр/с, H.264
+12-22 13:27:33.089 I/RinTest ( 3614): Файл: Movies/Rin-video maker/Rin_20261222_132731.mp4 in 1840 ms, 1000000 us, 480x848
+12-22 13:27:35.201 I/RinVM   ( 5561): export start: ExportSettings(shortSide=480, fps=24, hevc=false, maxQuality=true, tv=true), clips=2, duration=3000 ms, 1600x900p, 900x1600p
+12-22 13:27:35.286 I/RinVM   ( 5561): encoder c2.android.avc.encoder 848x480@24 video/avc 6367 kbit/s High profile
+12-22 13:29:10.119 I/RinVM   ( 5561): export done
+12-22 13:29:10.119 I/RinVM   ( 5561): Файл: content://media/external_primary/video/media/1000000023
+12-22 13:29:10.119 I/RinVM   ( 5561): Контейнер: ftyp(24) [mp42] moov(2144) free(1048) mdat(1609315) 
+12-22 13:29:10.119 I/RinVM   ( 5561): Дорожка 0: {track-id=1, level=4096, mime=video/avc, frame-count=72, profile=65536, language=```, color-standard=1, display-width=848, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=480, width=848, color-range=2, max-input-size=66073, frame-rate=24, height=480, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:29:10.119 I/RinVM   ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:29:10.119 I/RinVM   ( 5561):   профиль=65536 уровень=4096
+12-22 13:29:10.119 I/RinVM   ( 5561): Дорожка 1: {max-bitrate=320000, sample-rate=48000, track-id=2, durationUs=2986666, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:29:10.119 I/RinVM   ( 5561): Длительность 3000 мс, 848×480, поворот 0, битрейт 4300082
+12-22 13:29:10.119 I/RinVM   ( 5561): Первый кадр читается: true
+12-22 13:29:10.119 I/RinVM   ( 5561): Размер: 1574 КБ
+12-22 13:29:10.162 I/RinTest ( 5561): diag: Файл: content://media/external_primary/video/media/1000000023
+12-22 13:29:10.162 I/RinTest ( 5561): Контейнер: ftyp(24) [mp42] moov(2144) free(1048) mdat(1609315) 
+12-22 13:29:10.162 I/RinTest ( 5561): Дорожка 0: {track-id=1, level=4096, mime=video/avc, frame-count=72, profile=65536, language=```, color-standard=1, display-width=848, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=480, width=848, color-range=2, max-input-size=66073, frame-rate=24, height=480, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:29:10.162 I/RinTest ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:29:10.162 I/RinTest ( 5561):   профиль=65536 уровень=4096
+12-22 13:29:10.162 I/RinTest ( 5561): Дорожка 1: {max-bitrate=320000, sample-rate=48000, track-id=2, durationUs=2986666, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:29:10.162 I/RinTest ( 5561): Длительность 3000 мс, 848×480, поворот 0, битрейт 4300082
+12-22 13:29:10.162 I/RinTest ( 5561): Первый кадр читается: true
+12-22 13:29:10.162 I/RinTest ( 5561): Размер: 1574 КБ
+12-22 13:29:10.167 I/RinTest ( 5561): export 848×480, 24 кадр/с, H.264
+12-22 13:29:10.167 I/RinTest ( 5561): Файл: Movies/Rin-video maker/Rin_20261222_132735.mp4 in 94969 ms, 3000000 us, 848x480
+12-22 13:29:10.369 I/RinVM   ( 5561): export start: ExportSettings(shortSide=480, fps=24, hevc=false, maxQuality=true, tv=true), clips=2, duration=3500 ms, 848x480v, 900x1600p
+12-22 13:29:10.388 I/RinVM   ( 5561): encoder c2.android.avc.encoder 480x848@24 video/avc 6367 kbit/s High profile
+12-22 13:29:21.581 I/RinVM   ( 5561): export done
+12-22 13:29:21.581 I/RinVM   ( 5561): Файл: content://media/external_primary/video/media/1000000024
+12-22 13:29:21.581 I/RinVM   ( 5561): Контейнер: ftyp(24) [mp42] moov(2308) free(884) mdat(1440508) 
+12-22 13:29:21.581 I/RinVM   ( 5561): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=3498666, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:29:21.581 I/RinVM   ( 5561): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=84, profile=65536, language=```, color-standard=1, display-width=480, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3500000, display-height=848, width=480, color-range=2, max-input-size=39916, frame-rate=24, height=848, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:29:21.581 I/RinVM   ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:29:21.581 I/RinVM   ( 5561):   профиль=65536 уровень=4096
+12-22 13:29:21.581 I/RinVM   ( 5561): Длительность 3500 мс, 480×848, поворот 0, битрейт 3299940
+12-22 13:29:21.581 I/RinVM   ( 5561): Первый кадр читается: true
+12-22 13:29:21.581 I/RinVM   ( 5561): Размер: 1409 КБ
+12-22 13:29:21.625 I/RinTest ( 5561): diag: Файл: content://media/external_primary/video/media/1000000024
+12-22 13:29:21.625 I/RinTest ( 5561): Контейнер: ftyp(24) [mp42] moov(2308) free(884) mdat(1440508) 
+12-22 13:29:21.625 I/RinTest ( 5561): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=3498666, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:29:21.625 I/RinTest ( 5561): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=84, profile=65536, language=```, color-standard=1, display-width=480, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3500000, display-height=848, width=480, color-range=2, max-input-size=39916, frame-rate=24, height=848, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:29:21.625 I/RinTest ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:29:21.625 I/RinTest ( 5561):   профиль=65536 уровень=4096
+12-22 13:29:21.625 I/RinTest ( 5561): Длительность 3500 мс, 480×848, поворот 0, битрейт 3299940
+12-22 13:29:21.625 I/RinTest ( 5561): Первый кадр читается: true
+12-22 13:29:21.625 I/RinTest ( 5561): Размер: 1409 КБ
+12-22 13:29:21.630 I/RinTest ( 5561): export 480×848, 24 кадр/с, H.264
+12-22 13:29:21.630 I/RinTest ( 5561): Файл: Movies/Rin-video maker/Rin_20261222_132910.mp4 in 11261 ms, 3500000 us, 480x848
+12-22 13:29:21.964 I/RinVM   ( 5561): app started, Google sdk_gphone64_x86_64, Android 34
+12-22 13:29:27.584 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:29:32.585 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:29:37.586 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:29:42.587 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:29:47.587 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:29:52.588 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:29:57.589 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:30:02.590 I/RinTest ( 5561): main thread: android.graphics.HardwareRenderer.nSyncAndDrawFrame(Native Method) < android.graphics.HardwareRenderer.syncAndDrawFrame(HardwareRenderer.java:484) < android.view.ThreadedRenderer.draw(ThreadedRenderer.java:816) < android.view.ViewRootImpl.draw(ViewRootImpl.java:4939) < android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4643) < android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3822) < android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2465) < android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:9305) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1339) < android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348) < android.view.Choreographer.doCallbacks(Choreographer.java:952) < android.view.Choreographer.doFrame(Choreographer.java:882) < android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322) < android.os.Handler.handleCallback(Handler.java:958)
+12-22 13:32:02.259 I/RinVM   ( 5561): export start: ExportSettings(shortSide=480, fps=24, hevc=false, maxQuality=true, tv=true), clips=1, duration=1000 ms, 848x480p
+12-22 13:32:02.292 I/RinVM   ( 5561): encoder c2.android.avc.encoder 848x480@24 video/avc 6367 kbit/s High profile
+12-22 13:32:02.783 I/RinVM   ( 5561): export done
+12-22 13:32:02.783 I/RinVM   ( 5561): Файл: content://media/external_primary/video/media/1000000025
+12-22 13:32:02.783 I/RinVM   ( 5561): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42545) 
+12-22 13:32:02.783 I/RinVM   ( 5561): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:32:02.783 I/RinVM   ( 5561): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=848, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=480, width=848, color-range=2, max-input-size=2997, frame-rate=24, height=480, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:32:02.783 I/RinVM   ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:32:02.783 I/RinVM   ( 5561):   профиль=65536 уровень=4096
+12-22 13:32:02.783 I/RinVM   ( 5561): Длительность 1000 мс, 848×480, поворот 0, битрейт 366088
+12-22 13:32:02.783 I/RinVM   ( 5561): Первый кадр читается: true
+12-22 13:32:02.783 I/RinVM   ( 5561): Размер: 44 КБ
+12-22 13:32:02.849 I/RinTest ( 5561): diag: Файл: content://media/external_primary/video/media/1000000025
+12-22 13:32:02.849 I/RinTest ( 5561): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42545) 
+12-22 13:32:02.849 I/RinTest ( 5561): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:32:02.849 I/RinTest ( 5561): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=848, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=480, width=848, color-range=2, max-input-size=2997, frame-rate=24, height=480, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:32:02.849 I/RinTest ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:32:02.849 I/RinTest ( 5561):   профиль=65536 уровень=4096
+12-22 13:32:02.849 I/RinTest ( 5561): Длительность 1000 мс, 848×480, поворот 0, битрейт 366088
+12-22 13:32:02.849 I/RinTest ( 5561): Первый кадр читается: true
+12-22 13:32:02.849 I/RinTest ( 5561): Размер: 44 КБ
+12-22 13:32:02.854 I/RinTest ( 5561): export 848×480, 24 кадр/с, H.264
+12-22 13:32:02.854 I/RinTest ( 5561): Файл: Movies/Rin-video maker/Rin_20261222_133202.mp4 in 595 ms, 1000000 us, 848x480
+12-22 13:32:02.912 I/RinVM   ( 5561): export start: ExportSettings(shortSide=480, fps=24, hevc=false, maxQuality=true, tv=true), clips=1, duration=1000 ms, 848x480v
+12-22 13:32:02.925 I/RinVM   ( 5561): encoder c2.android.avc.encoder 480x848@24 video/avc 6367 kbit/s High profile
+12-22 13:32:03.693 I/RinVM   ( 5561): export done
+12-22 13:32:03.693 I/RinVM   ( 5561): Файл: content://media/external_primary/video/media/1000000026
+12-22 13:32:03.693 I/RinVM   ( 5561): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42484) 
+12-22 13:32:03.693 I/RinVM   ( 5561): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:32:03.693 I/RinVM   ( 5561): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=480, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=848, width=480, color-range=2, max-input-size=2936, frame-rate=24, height=848, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:32:03.693 I/RinVM   ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:32:03.693 I/RinVM   ( 5561):   профиль=65536 уровень=4096
+12-22 13:32:03.693 I/RinVM   ( 5561): Длительность 1000 мс, 480×848, поворот 0, битрейт 365600
+12-22 13:32:03.693 I/RinVM   ( 5561): Первый кадр читается: true
+12-22 13:32:03.693 I/RinVM   ( 5561): Размер: 44 КБ
+12-22 13:32:03.744 I/RinTest ( 5561): diag: Файл: content://media/external_primary/video/media/1000000026
+12-22 13:32:03.744 I/RinTest ( 5561): Контейнер: ftyp(24) [mp42] moov(1488) free(1704) mdat(42484) 
+12-22 13:32:03.744 I/RinTest ( 5561): Дорожка 0: {max-bitrate=320000, sample-rate=48000, track-id=1, durationUs=981333, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=320000, language=```, aac-profile=2, max-input-size=874, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}
+12-22 13:32:03.744 I/RinTest ( 5561): Дорожка 1: {track-id=2, level=4096, mime=video/avc, frame-count=24, profile=65536, language=```, color-standard=1, display-width=480, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=1000000, display-height=848, width=480, color-range=2, max-input-size=2936, frame-rate=24, height=848, csd-0=java.nio.HeapByteBuffer[pos=0 lim=21 cap=21]}
+12-22 13:32:03.744 I/RinTest ( 5561):   декодер на этом телефоне: c2.goldfish.h264.decoder
+12-22 13:32:03.744 I/RinTest ( 5561):   профиль=65536 уровень=4096
+12-22 13:32:03.744 I/RinTest ( 5561): Длительность 1000 мс, 480×848, поворот 0, битрейт 365600
+12-22 13:32:03.744 I/RinTest ( 5561): Первый кадр читается: true
+12-22 13:32:03.744 I/RinTest ( 5561): Размер: 44 КБ
+12-22 13:32:03.747 I/RinTest ( 5561): export 480×848, 24 кадр/с, H.264
+12-22 13:32:03.747 I/RinTest ( 5561): Файл: Movies/Rin-video maker/Rin_20261222_133202.mp4 in 835 ms, 1000000 us, 480x848
+12-22 13:32:04.547 I/RinTest ( 6675): T 0 3D|Куб влево
+12-22 13:32:06.897 I/RinTest ( 6675): T 0 done 2350 ms
+12-22 13:32:06.897 I/RinTest ( 6675): transition 0 of 420
+12-22 13:32:06.897 I/RinTest ( 6675): T 1 3D|Куб вправо
+12-22 13:32:06.904 I/RinTest ( 6675): T 1 done 7 ms
+12-22 13:32:06.904 I/RinTest ( 6675): T 2 3D|Куб вверх
+12-22 13:32:06.911 I/RinTest ( 6675): T 2 done 7 ms
+12-22 13:32:06.911 I/RinTest ( 6675): T 3 3D|Куб вниз
+12-22 13:32:06.918 I/RinTest ( 6675): T 3 done 7 ms
+12-22 13:32:06.918 I/RinTest ( 6675): T 4 3D|Комната влево
+12-22 13:32:06.924 I/RinTest ( 6675): T 4 done 6 ms
+12-22 13:32:06.925 I/RinTest ( 6675): T 5 3D|Комната вправо
+12-22 13:32:06.931 I/RinTest ( 6675): T 5 done 6 ms
+12-22 13:32:06.931 I/RinTest ( 6675): T 6 3D|Комната вверх
+12-22 13:32:06.938 I/RinTest ( 6675): T 6 done 7 ms
+12-22 13:32:06.938 I/RinTest ( 6675): T 7 3D|Комната вниз
+12-22 13:32:06.944 I/RinTest ( 6675): T 7 done 6 ms
+12-22 13:32:06.944 I/RinTest ( 6675): T 8 3D|Переворот вправо
+12-22 13:32:06.950 I/RinTest ( 6675): T 8 done 6 ms
+12-22 13:32:06.951 I/RinTest ( 6675): T 9 3D|Переворот влево
+12-22 13:32:06.957 I/RinTest ( 6675): T 9 done 6 ms
+12-22 13:32:06.957 I/RinTest ( 6675): T 10 3D|Переворот вверх
+12-22 13:32:06.963 I/RinTest ( 6675): T 10 done 6 ms
+12-22 13:32:06.964 I/RinTest ( 6675): T 11 3D|Переворот вниз
+12-22 13:32:06.970 I/RinTest ( 6675): T 11 done 6 ms
+12-22 13:32:06.970 I/RinTest ( 6675): T 12 3D|Переворот по диагонали
+12-22 13:32:06.977 I/RinTest ( 6675): T 12 done 7 ms
+12-22 13:32:06.977 I/RinTest ( 6675): T 13 3D|Переворот обратная диагональ
+12-22 13:32:06.983 I/RinTest ( 6675): T 13 done 6 ms
+12-22 13:32:06.983 I/RinTest ( 6675): T 14 3D|Двери открываются
+12-22 13:32:06.989 I/RinTest ( 6675): T 14 done 6 ms
+12-22 13:32:06.989 I/RinTest ( 6675): T 15 3D|Ворота открываются
+12-22 13:32:06.995 I/RinTest ( 6675): T 15 done 6 ms
+12-22 13:32:06.996 I/RinTest ( 6675): T 16 3D|Двери закрываются
+12-22 13:32:07.002 I/RinTest ( 6675): T 16 done 7 ms
+12-22 13:32:07.002 I/RinTest ( 6675): T 17 3D|Ворота закрываются
+12-22 13:32:07.009 I/RinTest ( 6675): T 17 done 7 ms
+12-22 13:32:07.009 I/RinTest ( 6675): T 18 3D|Створка уходит слева
+12-22 13:32:07.016 I/RinTest ( 6675): T 18 done 7 ms
+12-22 13:32:07.016 I/RinTest ( 6675): T 19 3D|Створка входит слева
+12-22 13:32:07.022 I/RinTest ( 6675): T 19 done 6 ms
+12-22 13:32:07.022 I/RinTest ( 6675): T 20 3D|Створка уходит справа
+12-22 13:32:07.029 I/RinTest ( 6675): T 20 done 7 ms
+12-22 13:32:07.029 I/RinTest ( 6675): T 21 3D|Створка входит справа
+12-22 13:32:07.036 I/RinTest ( 6675): T 21 done 7 ms
+12-22 13:32:07.036 I/RinTest ( 6675): T 22 3D|Створка уходит сверху
+12-22 13:32:07.043 I/RinTest ( 6675): T 22 done 7 ms
+12-22 13:32:07.043 I/RinTest ( 6675): T 23 3D|Створка входит сверху
+12-22 13:32:07.050 I/RinTest ( 6675): T 23 done 7 ms
+12-22 13:32:07.050 I/RinTest ( 6675): T 24 3D|Створка уходит снизу
+12-22 13:32:07.057 I/RinTest ( 6675): T 24 done 7 ms
+12-22 13:32:07.057 I/RinTest ( 6675): T 25 3D|Створка входит снизу
+12-22 13:32:07.064 I/RinTest ( 6675): T 25 done 7 ms
+12-22 13:32:07.064 I/RinTest ( 6675): T 26 3D|Вихрь в даль
+12-22 13:32:07.071 I/RinTest ( 6675): T 26 done 7 ms
+12-22 13:32:07.072 I/RinTest ( 6675): T 27 3D|Обратный вихрь
+12-22 13:32:07.078 I/RinTest ( 6675): T 27 done 6 ms
+12-22 13:32:07.078 I/RinTest ( 6675): T 28 3D|Падающая карточка
+12-22 13:32:07.085 I/RinTest ( 6675): T 28 done 7 ms
+12-22 13:32:07.085 I/RinTest ( 6675): T 29 3D|Улетающая карточка
+12-22 13:32:07.092 I/RinTest ( 6675): T 29 done 7 ms
+12-22 13:32:07.092 I/RinTest ( 6675): T 30 3D|Карусель влево
+12-22 13:32:07.099 I/RinTest ( 6675): T 30 done 7 ms
+12-22 13:32:07.099 I/RinTest ( 6675): T 31 3D|Карусель вправо
+12-22 13:32:07.105 I/RinTest ( 6675): T 31 done 6 ms
+12-22 13:32:07.105 I/RinTest ( 6675): T 32 3D|Карусель вверх
+12-22 13:32:07.112 I/RinTest ( 6675): T 32 done 7 ms
+12-22 13:32:07.112 I/RinTest ( 6675): T 33 3D|Карусель вниз
+12-22 13:32:07.118 I/RinTest ( 6675): T 33 done 6 ms
+12-22 13:32:07.118 I/RinTest ( 6675): T 34 3D|Жалюзи вертикальные
+12-22 13:32:07.125 I/RinTest ( 6675): T 34 done 7 ms
+12-22 13:32:07.125 I/RinTest ( 6675): T 35 3D|Жалюзи горизонтальные
+12-22 13:32:07.131 I/RinTest ( 6675): T 35 done 6 ms
+12-22 13:32:07.131 I/RinTest ( 6675): T 36 3D|Узкие ламели
+12-22 13:32:07.138 I/RinTest ( 6675): T 36 done 7 ms
+12-22 13:32:07.138 I/RinTest ( 6675): T 37 3D|Узкие планки
+12-22 13:32:07.144 I/RinTest ( 6675): T 37 done 6 ms
+12-22 13:32:07.144 I/RinTest ( 6675): T 38 3D|Плитки волной
+12-22 13:32:07.149 I/RinTest ( 6675): T 38 done 5 ms
+12-22 13:32:07.150 I/RinTest ( 6675): T 39 3D|Мозаика вразнобой
+12-22 13:32:07.158 I/RinTest ( 6675): T 39 done 8 ms
+12-22 13:32:07.158 I/RinTest ( 6675): T 40 3D|Шахматные плитки
+12-22 13:32:07.164 I/RinTest ( 6675): T 40 done 6 ms
+12-22 13:32:07.164 I/RinTest ( 6675): T 41 3D|Плитки из центра
+12-22 13:32:07.170 I/RinTest ( 6675): T 41 done 6 ms
+12-22 13:32:07.170 I/RinTest ( 6675): T 42 Простые|Растворение
+12-22 13:32:08.736 I/RinTest ( 6675): T 42 done 1566 ms
+12-22 13:32:08.737 I/RinTest ( 6675): T 43 Простые|Плавное растворение
+12-22 13:32:08.744 I/RinTest ( 6675): T 43 done 8 ms
+12-22 13:32:08.744 I/RinTest ( 6675): T 44 Простые|Через чёрный
+12-22 13:32:08.750 I/RinTest ( 6675): T 44 done 6 ms
+12-22 13:32:08.750 I/RinTest ( 6675): T 45 Простые|Через белый
+12-22 13:32:08.757 I/RinTest ( 6675): T 45 done 7 ms
+12-22 13:32:08.757 I/RinTest ( 6675): T 46 Простые|Наезд влево
+12-22 13:32:08.763 I/RinTest ( 6675): T 46 done 6 ms
+12-22 13:32:08.763 I/RinTest ( 6675): T 47 Простые|Уход влево
+12-22 13:32:08.769 I/RinTest ( 6675): T 47 done 6 ms
+12-22 13:32:08.770 I/RinTest ( 6675): T 48 Простые|Сдвиг влево
+12-22 13:32:08.776 I/RinTest ( 6675): T 48 done 6 ms
+12-22 13:32:08.776 I/RinTest ( 6675): T 49 Простые|Шторка влево
+12-22 13:32:08.783 I/RinTest ( 6675): T 49 done 7 ms
+12-22 13:32:08.783 I/RinTest ( 6675): T 50 Простые|Наезд вправо
+12-22 13:32:08.790 I/RinTest ( 6675): T 50 done 7 ms
+12-22 13:32:08.790 I/RinTest ( 6675): transition 50 of 420
+12-22 13:32:08.790 I/RinTest ( 6675): T 51 Простые|Уход вправо
+12-22 13:32:08.796 I/RinTest ( 6675): T 51 done 6 ms
+12-22 13:32:08.796 I/RinTest ( 6675): T 52 Простые|Сдвиг вправо
+12-22 13:32:08.802 I/RinTest ( 6675): T 52 done 6 ms
+12-22 13:32:08.802 I/RinTest ( 6675): T 53 Простые|Шторка вправо
+12-22 13:32:08.809 I/RinTest ( 6675): T 53 done 6 ms
+12-22 13:32:08.809 I/RinTest ( 6675): T 54 Простые|Наезд вверх
+12-22 13:32:08.815 I/RinTest ( 6675): T 54 done 6 ms
+12-22 13:32:08.815 I/RinTest ( 6675): T 55 Простые|Уход вверх
+12-22 13:32:08.822 I/RinTest ( 6675): T 55 done 7 ms
+12-22 13:32:08.822 I/RinTest ( 6675): T 56 Простые|Сдвиг вверх
+12-22 13:32:08.828 I/RinTest ( 6675): T 56 done 6 ms
+12-22 13:32:08.829 I/RinTest ( 6675): T 57 Простые|Шторка вверх
+12-22 13:32:08.835 I/RinTest ( 6675): T 57 done 6 ms
+12-22 13:32:08.835 I/RinTest ( 6675): T 58 Простые|Наезд вниз
+12-22 13:32:08.841 I/RinTest ( 6675): T 58 done 6 ms
+12-22 13:32:08.841 I/RinTest ( 6675): T 59 Простые|Уход вниз
+12-22 13:32:08.848 I/RinTest ( 6675): T 59 done 7 ms
+12-22 13:32:08.848 I/RinTest ( 6675): T 60 Простые|Сдвиг вниз
+12-22 13:32:08.855 I/RinTest ( 6675): T 60 done 7 ms
+12-22 13:32:08.855 I/RinTest ( 6675): T 61 Простые|Шторка вниз
+12-22 13:32:08.861 I/RinTest ( 6675): T 61 done 6 ms
+12-22 13:32:08.861 I/RinTest ( 6675): T 62 Простые|Шторка вправо-вверх
+12-22 13:32:08.868 I/RinTest ( 6675): T 62 done 7 ms
+12-22 13:32:08.868 I/RinTest ( 6675): T 63 Простые|Сдвиг вправо-вверх
+12-22 13:32:08.874 I/RinTest ( 6675): T 63 done 6 ms
+12-22 13:32:08.875 I/RinTest ( 6675): T 64 Простые|Шторка влево-вверх
+12-22 13:32:08.881 I/RinTest ( 6675): T 64 done 6 ms
+12-22 13:32:08.881 I/RinTest ( 6675): T 65 Простые|Сдвиг влево-вверх
+12-22 13:32:08.888 I/RinTest ( 6675): T 65 done 7 ms
+12-22 13:32:08.888 I/RinTest ( 6675): T 66 Простые|Шторка вправо-вниз
+12-22 13:32:08.895 I/RinTest ( 6675): T 66 done 7 ms
+12-22 13:32:08.895 I/RinTest ( 6675): T 67 Простые|Сдвиг вправо-вниз
+12-22 13:32:08.902 I/RinTest ( 6675): T 67 done 7 ms
+12-22 13:32:08.902 I/RinTest ( 6675): T 68 Простые|Шторка влево-вниз
+12-22 13:32:08.909 I/RinTest ( 6675): T 68 done 7 ms
+12-22 13:32:08.909 I/RinTest ( 6675): T 69 Простые|Сдвиг влево-вниз
+12-22 13:32:08.915 I/RinTest ( 6675): T 69 done 6 ms
+12-22 13:32:08.915 I/RinTest ( 6675): T 70 Простые|Увеличение
+12-22 13:32:08.922 I/RinTest ( 6675): T 70 done 7 ms
+12-22 13:32:08.922 I/RinTest ( 6675): T 71 Простые|Уменьшение
+12-22 13:32:08.928 I/RinTest ( 6675): T 71 done 6 ms
+12-22 13:32:08.928 I/RinTest ( 6675): T 72 Простые|Нырок
+12-22 13:32:08.935 I/RinTest ( 6675): T 72 done 7 ms
+12-22 13:32:08.935 I/RinTest ( 6675): T 73 Простые|Раздвиг в стороны
+12-22 13:32:08.942 I/RinTest ( 6675): T 73 done 7 ms
+12-22 13:32:08.942 I/RinTest ( 6675): T 74 Простые|Раздвиг вверх-вниз
+12-22 13:32:08.948 I/RinTest ( 6675): T 74 done 6 ms
+12-22 13:32:08.948 I/RinTest ( 6675): T 75 Простые|Схождение с боков
+12-22 13:32:08.955 I/RinTest ( 6675): T 75 done 7 ms
+12-22 13:32:08.955 I/RinTest ( 6675): T 76 Простые|Схождение сверху и снизу
+12-22 13:32:08.962 I/RinTest ( 6675): T 76 done 7 ms
+12-22 13:32:08.962 I/RinTest ( 6675): T 77 Простые|Круг открывается
+12-22 13:32:08.969 I/RinTest ( 6675): T 77 done 6 ms
+12-22 13:32:08.969 I/RinTest ( 6675): T 78 Простые|Круг закрывается
+12-22 13:32:08.975 I/RinTest ( 6675): T 78 done 6 ms
+12-22 13:32:08.975 I/RinTest ( 6675): T 79 Простые|Окно открывается
+12-22 13:32:08.982 I/RinTest ( 6675): T 79 done 7 ms
+12-22 13:32:08.982 I/RinTest ( 6675): T 80 Простые|Окно закрывается
+12-22 13:32:08.989 I/RinTest ( 6675): T 80 done 7 ms
+12-22 13:32:08.989 I/RinTest ( 6675): T 81 Простые|Полосы вертикальные
+12-22 13:32:08.996 I/RinTest ( 6675): T 81 done 7 ms
+12-22 13:32:08.996 I/RinTest ( 6675): T 82 Простые|Полосы горизонтальные
+12-22 13:32:09.003 I/RinTest ( 6675): T 82 done 7 ms
+12-22 13:32:09.003 I/RinTest ( 6675): T 83 Простые|Сжатие в точку
+12-22 13:32:09.009 I/RinTest ( 6675): T 83 done 6 ms
+12-22 13:32:09.009 I/RinTest ( 6675): T 84 Простые|Выход из точки
+12-22 13:32:09.015 I/RinTest ( 6675): T 84 done 6 ms
+12-22 13:32:09.015 I/RinTest ( 6675): T 85 Градиентные|Закат слева
+12-22 13:32:09.685 I/RinTest ( 6675): T 85 done 670 ms
+12-22 13:32:09.685 I/RinTest ( 6675): T 86 Градиентные|Океан справа
+12-22 13:32:09.692 I/RinTest ( 6675): T 86 done 7 ms
+12-22 13:32:09.692 I/RinTest ( 6675): T 87 Градиентные|Рассвет сверху
+12-22 13:32:09.698 I/RinTest ( 6675): T 87 done 6 ms
+12-22 13:32:09.698 I/RinTest ( 6675): T 88 Градиентные|Изумруд снизу
+12-22 13:32:09.705 I/RinTest ( 6675): T 88 done 7 ms
+12-22 13:32:09.705 I/RinTest ( 6675): T 89 Градиентные|Золотая диагональ
+12-22 13:32:09.711 I/RinTest ( 6675): T 89 done 6 ms
+12-22 13:32:09.711 I/RinTest ( 6675): T 90 Градиентные|Лунная диагональ
+12-22 13:32:09.718 I/RinTest ( 6675): T 90 done 7 ms
+12-22 13:32:09.718 I/RinTest ( 6675): T 91 Градиентные|Неоновая диагональ
+12-22 13:32:09.724 I/RinTest ( 6675): T 91 done 6 ms
+12-22 13:32:09.724 I/RinTest ( 6675): T 92 Градиентные|Огненная диагональ
+12-22 13:32:09.730 I/RinTest ( 6675): T 92 done 6 ms
+12-22 13:32:09.730 I/RinTest ( 6675): T 93 Градиентные|Круг света
+12-22 13:32:09.737 I/RinTest ( 6675): T 93 done 7 ms
+12-22 13:32:09.737 I/RinTest ( 6675): T 94 Градиентные|Свет в центр
+12-22 13:32:09.743 I/RinTest ( 6675): T 94 done 6 ms
+12-22 13:32:09.743 I/RinTest ( 6675): T 95 Градиентные|Часовая стрелка
+12-22 13:32:09.749 I/RinTest ( 6675): T 95 done 6 ms
+12-22 13:32:09.749 I/RinTest ( 6675): T 96 Градиентные|Против часовой
+12-22 13:32:09.756 I/RinTest ( 6675): T 96 done 7 ms
+12-22 13:32:09.756 I/RinTest ( 6675): T 97 Градиентные|Алмаз
+12-22 13:32:09.762 I/RinTest ( 6675): T 97 done 6 ms
+12-22 13:32:09.762 I/RinTest ( 6675): T 98 Градиентные|Рамка
+12-22 13:32:09.769 I/RinTest ( 6675): T 98 done 7 ms
+12-22 13:32:09.769 I/RinTest ( 6675): T 99 Градиентные|Эллипс
+12-22 13:32:09.776 I/RinTest ( 6675): T 99 done 7 ms
+12-22 13:32:09.776 I/RinTest ( 6675): T 100 Градиентные|Косые ленты
+12-22 13:32:09.782 I/RinTest ( 6675): T 100 done 6 ms
+12-22 13:32:09.782 I/RinTest ( 6675): transition 100 of 420
+12-22 13:32:09.782 I/RinTest ( 6675): T 101 Градиентные|Волны
+12-22 13:32:09.788 I/RinTest ( 6675): T 101 done 6 ms
+12-22 13:32:09.788 I/RinTest ( 6675): T 102 Градиентные|Спираль
+12-22 13:32:09.795 I/RinTest ( 6675): T 102 done 7 ms
+12-22 13:32:09.795 I/RinTest ( 6675): T 103 Градиентные|Облака
+12-22 13:32:09.802 I/RinTest ( 6675): T 103 done 7 ms
+12-22 13:32:09.802 I/RinTest ( 6675): T 104 Градиентные|Сердце
+12-22 13:32:09.809 I/RinTest ( 6675): T 104 done 7 ms
+12-22 13:32:09.809 I/RinTest ( 6675): T 105 Градиентные|Цветок
+12-22 13:32:09.815 I/RinTest ( 6675): T 105 done 6 ms
+12-22 13:32:09.815 I/RinTest ( 6675): T 106 Градиентные|Соты
+12-22 13:32:09.821 I/RinTest ( 6675): T 106 done 6 ms
+12-22 13:32:09.821 I/RinTest ( 6675): T 107 Градиентные|Звезда
+12-22 13:32:09.828 I/RinTest ( 6675): T 107 done 7 ms
+12-22 13:32:09.828 I/RinTest ( 6675): T 108 Градиентные|Крест
+12-22 13:32:09.833 I/RinTest ( 6675): T 108 done 5 ms
+12-22 13:32:09.833 I/RinTest ( 6675): T 109 Градиентные|Занавес в стороны
+12-22 13:32:09.840 I/RinTest ( 6675): T 109 done 7 ms
+12-22 13:32:09.840 I/RinTest ( 6675): T 110 Градиентные|Занавес по высоте
+12-22 13:32:09.846 I/RinTest ( 6675): T 110 done 6 ms
+12-22 13:32:09.846 I/RinTest ( 6675): T 111 Градиентные|Туман
+12-22 13:32:09.853 I/RinTest ( 6675): T 111 done 7 ms
+12-22 13:32:09.853 I/RinTest ( 6675): T 112 Градиентные|Кольца
+12-22 13:32:09.860 I/RinTest ( 6675): T 112 done 7 ms
+12-22 13:32:09.860 I/RinTest ( 6675): T 113 Градиентные|Шахматы
+12-22 13:32:09.866 I/RinTest ( 6675): T 113 done 6 ms
+12-22 13:32:09.866 I/RinTest ( 6675): T 114 Градиентные|Цветной дождь
+12-22 13:32:09.872 I/RinTest ( 6675): T 114 done 6 ms
+12-22 13:32:09.873 I/RinTest ( 6675): T 115 Градиентные|Веер
+12-22 13:32:09.879 I/RinTest ( 6675): T 115 done 6 ms
+12-22 13:32:09.879 I/RinTest ( 6675): T 116 Градиентные|Двойной веер
+12-22 13:32:09.886 I/RinTest ( 6675): T 116 done 7 ms
+12-22 13:32:09.886 I/RinTest ( 6675): T 117 Градиентные|Тройная спираль
+12-22 13:32:09.892 I/RinTest ( 6675): T 117 done 6 ms
+12-22 13:32:09.892 I/RinTest ( 6675): T 118 Градиентные|Морская волна
+12-22 13:32:09.899 I/RinTest ( 6675): T 118 done 7 ms
+12-22 13:32:09.899 I/RinTest ( 6675): T 119 Градиентные|Зигзаг
+12-22 13:32:09.905 I/RinTest ( 6675): T 119 done 6 ms
+12-22 13:32:09.905 I/RinTest ( 6675): T 120 Градиентные|Капли
+12-22 13:32:09.911 I/RinTest ( 6675): T 120 done 6 ms
+12-22 13:32:09.911 I/RinTest ( 6675): T 121 Градиентные|Лучи солнца
+12-22 13:32:09.917 I/RinTest ( 6675): T 121 done 6 ms
+12-22 13:32:09.917 I/RinTest ( 6675): T 122 Градиентные|Угол снизу слева
+12-22 13:32:09.923 I/RinTest ( 6675): T 122 done 6 ms
+12-22 13:32:09.923 I/RinTest ( 6675): T 123 Градиентные|Угол снизу справа
+12-22 13:32:09.930 I/RinTest ( 6675): T 123 done 7 ms
+12-22 13:32:09.930 I/RinTest ( 6675): T 124 Градиентные|Угол сверху слева
+12-22 13:32:09.937 I/RinTest ( 6675): T 124 done 7 ms
+12-22 13:32:09.937 I/RinTest ( 6675): T 125 Градиентные|Угол сверху справа
+12-22 13:32:09.943 I/RinTest ( 6675): T 125 done 6 ms
+12-22 13:32:09.943 I/RinTest ( 6675): T 126 Красивые|Размытый зум
+12-22 13:32:20.122 I/RinTest ( 6675): T 126 done 10179 ms
+12-22 13:32:20.122 I/RinTest ( 6675): T 127 Красивые|Кросс-зум
+12-22 13:32:20.129 I/RinTest ( 6675): T 127 done 7 ms
+12-22 13:32:20.129 I/RinTest ( 6675): T 128 Красивые|Рябь
+12-22 13:32:20.136 I/RinTest ( 6675): T 128 done 7 ms
+12-22 13:32:20.136 I/RinTest ( 6675): T 129 Красивые|Воронка
+12-22 13:32:20.142 I/RinTest ( 6675): T 129 done 6 ms
+12-22 13:32:20.143 I/RinTest ( 6675): T 130 Красивые|Пиксели
+12-22 13:32:20.148 I/RinTest ( 6675): T 130 done 5 ms
+12-22 13:32:20.148 I/RinTest ( 6675): T 131 Красивые|Глитч
+12-22 13:32:20.155 I/RinTest ( 6675): T 131 done 7 ms
+12-22 13:32:20.155 I/RinTest ( 6675): T 132 Красивые|Цветной сдвиг
+12-22 13:32:20.161 I/RinTest ( 6675): T 132 done 6 ms
+12-22 13:32:20.161 I/RinTest ( 6675): T 133 Красивые|Калейдоскоп
+12-22 13:32:20.168 I/RinTest ( 6675): T 133 done 7 ms
+12-22 13:32:20.168 I/RinTest ( 6675): T 134 Красивые|Горящая бумага
+12-22 13:32:20.175 I/RinTest ( 6675): T 134 done 7 ms
+12-22 13:32:20.175 I/RinTest ( 6675): T 135 Красивые|Плёночный ожог
+12-22 13:32:20.181 I/RinTest ( 6675): T 135 done 6 ms
+12-22 13:32:20.181 I/RinTest ( 6675): T 136 Красивые|Засветка
+12-22 13:32:20.188 I/RinTest ( 6675): T 136 done 7 ms
+12-22 13:32:20.188 I/RinTest ( 6675): T 137 Красивые|Вспышка
+12-22 13:32:20.195 I/RinTest ( 6675): T 137 done 7 ms
+12-22 13:32:20.195 I/RinTest ( 6675): T 138 Красивые|Таяние по свету
+12-22 13:32:20.201 I/RinTest ( 6675): T 138 done 6 ms
+12-22 13:32:20.202 I/RinTest ( 6675): T 139 Красивые|Быстрый взмах
+12-22 13:32:20.208 I/RinTest ( 6675): T 139 done 6 ms
+12-22 13:32:20.208 I/RinTest ( 6675): T 140 Красивые|Взмах вверх
+12-22 13:32:20.217 I/RinTest ( 6675): T 140 done 9 ms
+12-22 13:32:20.217 I/RinTest ( 6675): T 141 Красивые|Линза
+12-22 13:32:20.224 I/RinTest ( 6675): T 141 done 6 ms
+12-22 13:32:20.224 I/RinTest ( 6675): T 142 Красивые|Сон
+12-22 13:32:20.230 I/RinTest ( 6675): T 142 done 6 ms
+12-22 13:32:20.230 I/RinTest ( 6675): T 143 Красивые|Мозаика сот
+12-22 13:32:20.237 I/RinTest ( 6675): T 143 done 7 ms
+12-22 13:32:20.237 I/RinTest ( 6675): T 144 Красивые|Капля воды
+12-22 13:32:20.243 I/RinTest ( 6675): T 144 done 6 ms
+12-22 13:32:20.243 I/RinTest ( 6675): T 145 Красивые|Боке
+12-22 13:32:20.250 I/RinTest ( 6675): T 145 done 7 ms
+12-22 13:32:20.250 I/RinTest ( 6675): T 146 Красивые|Снежная метель
+12-22 13:32:20.256 I/RinTest ( 6675): T 146 done 6 ms
+12-22 13:32:20.256 I/RinTest ( 6675): T 147 Красивые|Осколки
+12-22 13:32:20.262 I/RinTest ( 6675): T 147 done 5 ms
+12-22 13:32:20.262 I/RinTest ( 6675): T 148 Красивые|Горошек
+12-22 13:32:20.268 I/RinTest ( 6675): T 148 done 6 ms
+12-22 13:32:20.268 I/RinTest ( 6675): T 149 Красивые|Вращение с зумом
+12-22 13:32:20.275 I/RinTest ( 6675): T 149 done 7 ms
+12-22 13:32:20.275 I/RinTest ( 6675): T 150 Красивые|Стекающая краска
+12-22 13:32:20.281 I/RinTest ( 6675): T 150 done 6 ms
+12-22 13:32:20.281 I/RinTest ( 6675): transition 150 of 420
+12-22 13:32:20.281 I/RinTest ( 6675): T 151 Красивые|Вращающееся размытие
+12-22 13:32:20.289 I/RinTest ( 6675): T 151 done 8 ms
+12-22 13:32:20.289 I/RinTest ( 6675): T 152 Красивые|Чернила
+12-22 13:32:20.296 I/RinTest ( 6675): T 152 done 7 ms
+12-22 13:32:20.296 I/RinTest ( 6675): T 153 Красивые|Искры
+12-22 13:32:20.303 I/RinTest ( 6675): T 153 done 7 ms
+12-22 13:32:20.303 I/RinTest ( 6675): T 154 Красивые|Растяжение
+12-22 13:32:20.310 I/RinTest ( 6675): T 154 done 7 ms
+12-22 13:32:20.310 I/RinTest ( 6675): T 155 Красивые|Отскок
+12-22 13:32:20.316 I/RinTest ( 6675): T 155 done 6 ms
+12-22 13:32:20.316 I/RinTest ( 6675): T 156 Красивые|Пружина
+12-22 13:32:20.323 I/RinTest ( 6675): T 156 done 7 ms
+12-22 13:32:20.323 I/RinTest ( 6675): T 157 Красивые|Вертушка
+12-22 13:32:20.330 I/RinTest ( 6675): T 157 done 7 ms
+12-22 13:32:20.330 I/RinTest ( 6675): T 158 Красивые|Жаркое марево
+12-22 13:32:20.337 I/RinTest ( 6675): T 158 done 7 ms
+12-22 13:32:20.337 I/RinTest ( 6675): T 159 Красивые|Разлёт строк
+12-22 13:32:20.343 I/RinTest ( 6675): T 159 done 6 ms
+12-22 13:32:20.343 I/RinTest ( 6675): T 160 Красивые|Мазки кистью
+12-22 13:32:20.350 I/RinTest ( 6675): T 160 done 7 ms
+12-22 13:32:20.350 I/RinTest ( 6675): T 161 Красивые|Мечтательный зум
+12-22 13:32:20.357 I/RinTest ( 6675): T 161 done 7 ms
+12-22 13:32:20.357 I/RinTest ( 6675): T 162 Красивые|Сияние
+12-22 13:32:20.363 I/RinTest ( 6675): T 162 done 6 ms
+12-22 13:32:20.363 I/RinTest ( 6675): T 163 Красивые|Обвал столбцов
+12-22 13:32:20.370 I/RinTest ( 6675): T 163 done 7 ms
+12-22 13:32:20.370 I/RinTest ( 6675): T 164 Красивые|Песок на ветру
+12-22 13:32:20.376 I/RinTest ( 6675): T 164 done 6 ms
+12-22 13:32:20.377 I/RinTest ( 6675): T 165 Красивые|Старый телевизор
+12-22 13:32:20.383 I/RinTest ( 6675): T 165 done 6 ms
+12-22 13:32:20.383 I/RinTest ( 6675): T 166 Красивые|Прилив
+12-22 13:32:20.389 I/RinTest ( 6675): T 166 done 6 ms
+12-22 13:32:20.389 I/RinTest ( 6675): T 167 Красивые|Стена огня
+12-22 13:32:20.396 I/RinTest ( 6675): T 167 done 7 ms
+12-22 13:32:20.396 I/RinTest ( 6675): T 168 Бумага и объём|Гармошка
+12-22 13:32:20.663 I/RinTest ( 6675): T 168 done 267 ms
+12-22 13:32:20.663 I/RinTest ( 6675): T 169 Бумага и объём|Перелистывание книги
+12-22 13:32:21.168 I/RinTest ( 6675): T 169 done 505 ms
+12-22 13:32:21.168 I/RinTest ( 6675): T 170 Бумага и объём|Обвал кирпичей
+12-22 13:32:21.602 I/RinTest ( 6675): T 170 done 434 ms
+12-22 13:32:21.602 I/RinTest ( 6675): T 171 Бумага и объём|Полёт бабочки
+12-22 13:32:21.870 I/RinTest ( 6675): T 171 done 268 ms
+12-22 13:32:21.870 I/RinTest ( 6675): T 172 Бумага и объём|Раздача карт
+12-22 13:32:22.332 I/RinTest ( 6675): T 172 done 462 ms
+12-22 13:32:22.332 I/RinTest ( 6675): T 173 Бумага и объём|Живые карточки
+12-22 13:32:22.601 I/RinTest ( 6675): T 173 done 269 ms
+12-22 13:32:22.601 I/RinTest ( 6675): T 174 Бумага и объём|Смахнуть карту
+12-22 13:32:22.938 I/RinTest ( 6675): T 174 done 337 ms
+12-22 13:32:22.938 I/RinTest ( 6675): T 175 Бумага и объём|На верёвке
+12-22 13:32:23.744 I/RinTest ( 6675): T 175 done 806 ms
+12-22 13:32:23.745 I/RinTest ( 6675): T 176 Бумага и объём|Упавшая монета
+12-22 13:32:24.036 I/RinTest ( 6675): T 176 done 291 ms
+12-22 13:32:24.036 I/RinTest ( 6675): T 177 Бумага и объём|За уголок
+12-22 13:32:24.274 I/RinTest ( 6675): T 177 done 238 ms
+12-22 13:32:24.274 I/RinTest ( 6675): T 178 Бумага и объём|Скомканный лист
+12-22 13:32:24.772 I/RinTest ( 6675): T 178 done 498 ms
+12-22 13:32:24.772 I/RinTest ( 6675): T 179 Бумага и объём|Куб с отражением
+12-22 13:32:25.327 I/RinTest ( 6675): T 179 done 555 ms
+12-22 13:32:25.327 I/RinTest ( 6675): T 180 Бумага и объём|Свиток
+12-22 13:32:25.611 I/RinTest ( 6675): T 180 done 284 ms
+12-22 13:32:25.611 I/RinTest ( 6675): T 181 Бумага и объём|Бублик
+12-22 13:32:26.070 I/RinTest ( 6675): T 181 done 458 ms
+12-22 13:32:26.070 I/RinTest ( 6675): T 182 Бумага и объём|Дверной проём
+12-22 13:32:26.359 I/RinTest ( 6675): T 182 done 289 ms
+12-22 13:32:26.359 I/RinTest ( 6675): T 183 Бумага и объём|Домино
+12-22 13:32:26.701 I/RinTest ( 6675): T 183 done 342 ms
+12-22 13:32:26.701 I/RinTest ( 6675): T 184 Бумага и объём|Опрокидывание
+12-22 13:32:26.892 I/RinTest ( 6675): T 184 done 191 ms
+12-22 13:32:26.893 I/RinTest ( 6675): T 185 Бумага и объём|Порхающий лист
+12-22 13:32:27.437 I/RinTest ( 6675): T 185 done 544 ms
+12-22 13:32:27.437 I/RinTest ( 6675): T 186 Бумага и объём|Фольгированный шар
+12-22 13:32:28.241 I/RinTest ( 6675): T 186 done 804 ms
+12-22 13:32:28.241 I/RinTest ( 6675): T 187 Бумага и объём|Сгиб
+12-22 13:32:28.413 I/RinTest ( 6675): T 187 done 172 ms
+12-22 13:32:28.413 I/RinTest ( 6675): T 188 Бумага и объём|Воронка ткани
+12-22 13:32:28.658 I/RinTest ( 6675): T 188 done 245 ms
+12-22 13:32:28.658 I/RinTest ( 6675): T 189 Бумага и объём|Галерея
+12-22 13:32:29.186 I/RinTest ( 6675): T 189 done 528 ms
+12-22 13:32:29.187 I/RinTest ( 6675): T 190 Бумага и объём|Глобус
+12-22 13:32:29.582 I/RinTest ( 6675): T 190 done 395 ms
+12-22 13:32:29.583 I/RinTest ( 6675): T 191 Бумага и объём|Рубанок
+12-22 13:32:29.894 I/RinTest ( 6675): T 191 done 311 ms
+12-22 13:32:29.894 I/RinTest ( 6675): T 192 Бумага и объём|Складки ёлочкой
+12-22 13:32:30.226 I/RinTest ( 6675): T 192 done 332 ms
+12-22 13:32:30.226 I/RinTest ( 6675): T 193 Бумага и объём|Квадраты на петлях
+12-22 13:32:30.905 I/RinTest ( 6675): T 193 done 679 ms
+12-22 13:32:30.905 I/RinTest ( 6675): T 194 Бумага и объём|Внутри куба
+12-22 13:32:31.340 I/RinTest ( 6675): T 194 done 435 ms
+12-22 13:32:31.340 I/RinTest ( 6675): T 195 Бумага и объём|Загиб страницы
+12-22 13:32:32.127 I/RinTest ( 6675): T 195 done 787 ms
+12-22 13:32:32.127 I/RinTest ( 6675): T 196 Бумага и объём|Воздушный змей
+12-22 13:32:32.644 I/RinTest ( 6675): T 196 done 517 ms
+12-22 13:32:32.644 I/RinTest ( 6675): T 197 Бумага и объём|Оригами
+12-22 13:32:33.223 I/RinTest ( 6675): T 197 done 579 ms
+12-22 13:32:33.223 I/RinTest ( 6675): T 198 Бумага и объём|Слои бумаги
+12-22 13:32:33.684 I/RinTest ( 6675): T 198 done 461 ms
+12-22 13:32:33.684 I/RinTest ( 6675): T 199 Бумага и объём|Бумажный самолётик
+12-22 13:32:34.098 I/RinTest ( 6675): T 199 done 414 ms
+12-22 13:32:34.098 I/RinTest ( 6675): T 200 Бумага и объём|Разрыв бумаги
+12-22 13:32:34.435 I/RinTest ( 6675): T 200 done 337 ms
+12-22 13:32:34.435 I/RinTest ( 6675): transition 200 of 420
+12-22 13:32:34.435 I/RinTest ( 6675): T 201 Бумага и объём|Приподнять ткань
+12-22 13:32:34.868 I/RinTest ( 6675): T 201 done 433 ms
+12-22 13:32:34.868 I/RinTest ( 6675): T 202 Бумага и объём|Кубик-головоломка
+12-22 13:32:35.958 I/RinTest ( 6675): T 202 done 1090 ms
+12-22 13:32:35.958 I/RinTest ( 6675): T 203 Бумага и объём|Атласная лента
+12-22 13:32:36.164 I/RinTest ( 6675): T 203 done 206 ms
+12-22 13:32:36.164 I/RinTest ( 6675): T 204 Свет и огонь|Электрические дуги
+12-22 13:32:37.455 I/RinTest ( 6675): T 204 done 1291 ms
+12-22 13:32:37.455 I/RinTest ( 6675): T 205 Свет и огонь|Ультрафиолет
+12-22 13:32:37.735 I/RinTest ( 6675): T 205 done 280 ms
+12-22 13:32:37.735 I/RinTest ( 6675): T 206 Свет и огонь|Выбеливание
+12-22 13:32:38.141 I/RinTest ( 6675): T 206 done 406 ms
+12-22 13:32:38.141 I/RinTest ( 6675): T 207 Свет и огонь|Свечение
+12-22 13:32:38.537 I/RinTest ( 6675): T 207 done 396 ms
+12-22 13:32:38.537 I/RinTest ( 6675): T 208 Свет и огонь|Прожжённая плёнка
+12-22 13:32:38.718 I/RinTest ( 6675): T 208 done 181 ms
+12-22 13:32:38.718 I/RinTest ( 6675): T 209 Свет и огонь|Светлая мечта
+12-22 13:32:38.910 I/RinTest ( 6675): T 209 done 192 ms
+12-22 13:32:38.910 I/RinTest ( 6675): T 210 Свет и огонь|Языки пламени
+12-22 13:32:39.267 I/RinTest ( 6675): T 210 done 357 ms
+12-22 13:32:39.267 I/RinTest ( 6675): T 211 Свет и огонь|Огненная волна
+12-22 13:32:39.880 I/RinTest ( 6675): T 211 done 613 ms
+12-22 13:32:39.880 I/RinTest ( 6675): T 212 Свет и огонь|Мягкая вспышка
+12-22 13:32:40.018 I/RinTest ( 6675): T 212 done 138 ms
+12-22 13:32:40.018 I/RinTest ( 6675): T 213 Свет и огонь|Блёстки
+12-22 13:32:40.608 I/RinTest ( 6675): T 213 done 590 ms
+12-22 13:32:40.608 I/RinTest ( 6675): T 214 Свет и огонь|Золотой час
+12-22 13:32:40.816 I/RinTest ( 6675): T 214 done 208 ms
+12-22 13:32:40.816 I/RinTest ( 6675): T 215 Свет и огонь|Молния-лестница
+12-22 13:32:41.153 I/RinTest ( 6675): T 215 done 337 ms
+12-22 13:32:41.154 I/RinTest ( 6675): T 216 Свет и огонь|Лазерный луч
+12-22 13:32:41.579 I/RinTest ( 6675): T 216 done 425 ms
+12-22 13:32:41.579 I/RinTest ( 6675): T 217 Свет и огонь|Блик объектива
+12-22 13:32:41.927 I/RinTest ( 6675): T 217 done 348 ms
+12-22 13:32:41.927 I/RinTest ( 6675): T 218 Свет и огонь|Узоры молнии
+12-22 13:32:42.284 I/RinTest ( 6675): T 218 done 357 ms
+12-22 13:32:42.284 I/RinTest ( 6675): T 219 Свет и огонь|Лучи света
+12-22 13:32:42.710 I/RinTest ( 6675): T 219 done 426 ms
+12-22 13:32:42.710 I/RinTest ( 6675): T 220 Свет и огонь|Световые полосы
+12-22 13:32:43.209 I/RinTest ( 6675): T 220 done 499 ms
+12-22 13:32:43.209 I/RinTest ( 6675): T 221 Свет и огонь|Луч прожектора
+12-22 13:32:43.467 I/RinTest ( 6675): T 221 done 258 ms
+12-22 13:32:43.467 I/RinTest ( 6675): T 222 Свет и огонь|Гроза
+12-22 13:32:44.742 I/RinTest ( 6675): T 222 done 1275 ms
+12-22 13:32:44.742 I/RinTest ( 6675): T 223 Свет и огонь|Разлом молнии
+12-22 13:32:45.230 I/RinTest ( 6675): T 223 done 488 ms
+12-22 13:32:45.230 I/RinTest ( 6675): T 224 Свет и огонь|Наступление ночи
+12-22 13:32:45.477 I/RinTest ( 6675): T 224 done 247 ms
+12-22 13:32:45.478 I/RinTest ( 6675): T 225 Свет и огонь|Пересвет
+12-22 13:32:45.721 I/RinTest ( 6675): T 225 done 243 ms
+12-22 13:32:45.721 I/RinTest ( 6675): T 226 Свет и огонь|Цветные прожекторы
+12-22 13:32:46.037 I/RinTest ( 6675): T 226 done 316 ms
+12-22 13:32:46.037 I/RinTest ( 6675): T 227 Свет и огонь|Искристый дождь
+12-22 13:32:47.106 I/RinTest ( 6675): T 227 done 1069 ms
+12-22 13:32:47.106 I/RinTest ( 6675): T 228 Свет и огонь|Небесные фонарики
+12-22 13:32:47.553 I/RinTest ( 6675): T 228 done 447 ms
+12-22 13:32:47.553 I/RinTest ( 6675): T 229 Свет и огонь|Софит
+12-22 13:32:47.769 I/RinTest ( 6675): T 229 done 216 ms
+12-22 13:32:47.769 I/RinTest ( 6675): T 230 Свет и огонь|Игра теней
+12-22 13:32:48.090 I/RinTest ( 6675): T 230 done 321 ms
+12-22 13:32:48.091 I/RinTest ( 6675): T 231 Свет и огонь|Световая щель
+12-22 13:32:48.336 I/RinTest ( 6675): T 231 done 245 ms
+12-22 13:32:48.337 I/RinTest ( 6675): T 232 Природа и погода|Розовые облака
+12-22 13:32:48.711 I/RinTest ( 6675): T 232 done 373 ms
+12-22 13:32:48.711 I/RinTest ( 6675): T 233 Природа и погода|Цветение
+12-22 13:32:49.056 I/RinTest ( 6675): T 233 done 345 ms
+12-22 13:32:49.057 I/RinTest ( 6675): T 234 Природа и погода|Пена шампанского
+12-22 13:32:49.863 I/RinTest ( 6675): T 234 done 806 ms
+12-22 13:32:49.863 I/RinTest ( 6675): T 235 Природа и погода|Гряды облаков
+12-22 13:32:50.855 I/RinTest ( 6675): T 235 done 992 ms
+12-22 13:32:50.855 I/RinTest ( 6675): T 236 Природа и погода|Нырок в облака
+12-22 13:32:51.114 I/RinTest ( 6675): T 236 done 258 ms
+12-22 13:32:51.114 I/RinTest ( 6675): T 237 Природа и погода|Запотевшее стекло
+12-22 13:32:51.971 I/RinTest ( 6675): T 237 done 857 ms
+12-22 13:32:51.971 I/RinTest ( 6675): T 238 Природа и погода|Ледяной пар
+12-22 13:32:52.393 I/RinTest ( 6675): T 238 done 422 ms
+12-22 13:32:52.393 I/RinTest ( 6675): T 239 Природа и погода|Ливень
+12-22 13:32:52.893 I/RinTest ( 6675): T 239 done 500 ms
+12-22 13:32:52.893 I/RinTest ( 6675): T 240 Природа и погода|Окатить водой
+12-22 13:32:53.376 I/RinTest ( 6675): T 240 done 483 ms
+12-22 13:32:53.376 I/RinTest ( 6675): T 241 Природа и погода|Морозный узор
+12-22 13:32:54.747 I/RinTest ( 6675): T 241 done 1371 ms
+12-22 13:32:54.747 I/RinTest ( 6675): T 242 Природа и погода|Ледяные папоротники
+12-22 13:32:55.095 I/RinTest ( 6675): T 242 done 348 ms
+12-22 13:32:55.096 I/RinTest ( 6675): T 243 Природа и погода|Большой лист
+12-22 13:32:55.254 I/RinTest ( 6675): T 243 done 157 ms
+12-22 13:32:55.254 I/RinTest ( 6675): T 244 Природа и погода|Распустившийся цветок
+12-22 13:32:55.420 I/RinTest ( 6675): T 244 done 166 ms
+12-22 13:32:55.420 I/RinTest ( 6675): T 245 Природа и погода|Наполнение водой
+12-22 13:32:55.703 I/RinTest ( 6675): T 245 done 283 ms
+12-22 13:32:55.703 I/RinTest ( 6675): T 246 Природа и погода|Порыв лепестков
+12-22 13:32:56.251 I/RinTest ( 6675): T 246 done 548 ms
+12-22 13:32:56.251 I/RinTest ( 6675): T 247 Природа и погода|Песок времени
+12-22 13:32:56.557 I/RinTest ( 6675): T 247 done 306 ms
+12-22 13:32:56.557 I/RinTest ( 6675): T 248 Природа и погода|Песчаная буря
+12-22 13:32:57.135 I/RinTest ( 6675): T 248 done 578 ms
+12-22 13:32:57.136 I/RinTest ( 6675): T 249 Природа и погода|Морской прибой
+12-22 13:32:57.644 I/RinTest ( 6675): T 249 done 509 ms
+12-22 13:32:57.644 I/RinTest ( 6675): T 250 Природа и погода|Дым
+12-22 13:32:58.047 I/RinTest ( 6675): T 250 done 403 ms
+12-22 13:32:58.047 I/RinTest ( 6675): transition 250 of 420
+12-22 13:32:58.048 I/RinTest ( 6675): T 251 Природа и погода|Снежки
+12-22 13:32:58.477 I/RinTest ( 6675): T 251 done 429 ms
+12-22 13:32:58.477 I/RinTest ( 6675): T 252 Природа и погода|Снежинка
+12-22 13:32:59.087 I/RinTest ( 6675): T 252 done 610 ms
+12-22 13:32:59.088 I/RinTest ( 6675): T 253 Природа и погода|Капля
+12-22 13:32:59.524 I/RinTest ( 6675): T 253 done 436 ms
+12-22 13:32:59.525 I/RinTest ( 6675): T 254 Природа и погода|Окно в воде
+12-22 13:32:59.945 I/RinTest ( 6675): T 254 done 420 ms
+12-22 13:32:59.945 I/RinTest ( 6675): T 255 Природа и погода|Лужа под дождём
+12-22 13:33:00.403 I/RinTest ( 6675): T 255 done 458 ms
+12-22 13:33:00.403 I/RinTest ( 6675): T 256 Природа и погода|Смерч
+12-22 13:33:00.673 I/RinTest ( 6675): T 256 done 270 ms
+12-22 13:33:00.673 I/RinTest ( 6675): T 257 Природа и погода|Ветер
+12-22 13:33:00.854 I/RinTest ( 6675): T 257 done 181 ms
+12-22 13:33:00.854 I/RinTest ( 6675): T 258 Природа и погода|Испарение
+12-22 13:33:01.398 I/RinTest ( 6675): T 258 done 544 ms
+12-22 13:33:01.398 I/RinTest ( 6675): T 259 Природа и погода|Галактика
+12-22 13:33:01.763 I/RinTest ( 6675): T 259 done 365 ms
+12-22 13:33:01.763 I/RinTest ( 6675): T 260 Природа и погода|Чёрная дыра
+12-22 13:33:02.577 I/RinTest ( 6675): T 260 done 814 ms
+12-22 13:33:02.577 I/RinTest ( 6675): T 261 Краски и жидкости|Бусины-капли
+12-22 13:33:02.912 I/RinTest ( 6675): T 261 done 335 ms
+12-22 13:33:02.912 I/RinTest ( 6675): T 262 Краски и жидкости|Мазок кисти
+12-22 13:33:03.253 I/RinTest ( 6675): T 262 done 341 ms
+12-22 13:33:03.253 I/RinTest ( 6675): T 263 Краски и жидкости|Краски холи
+12-22 13:33:03.596 I/RinTest ( 6675): T 263 done 343 ms
+12-22 13:33:03.596 I/RinTest ( 6675): T 264 Краски и жидкости|Цветовые поля
+12-22 13:33:03.768 I/RinTest ( 6675): T 264 done 172 ms
+12-22 13:33:03.769 I/RinTest ( 6675): T 265 Краски и жидкости|Разводы
+12-22 13:33:03.991 I/RinTest ( 6675): T 265 done 221 ms
+12-22 13:33:03.991 I/RinTest ( 6675): T 266 Краски и жидкости|Плавный наплыв
+12-22 13:33:04.134 I/RinTest ( 6675): T 266 done 143 ms
+12-22 13:33:04.134 I/RinTest ( 6675): T 267 Краски и жидкости|Чернильный отпечаток
+12-22 13:33:05.357 I/RinTest ( 6675): T 267 done 1223 ms
+12-22 13:33:05.357 I/RinTest ( 6675): T 268 Краски и жидкости|Расплывающиеся пятна
+12-22 13:33:05.635 I/RinTest ( 6675): T 268 done 278 ms
+12-22 13:33:05.635 I/RinTest ( 6675): T 269 Краски и жидкости|Отпечатки ладоней
+12-22 13:33:06.021 I/RinTest ( 6675): T 269 done 386 ms
+12-22 13:33:06.021 I/RinTest ( 6675): T 270 Краски и жидкости|Плавление плёнки
+12-22 13:33:06.359 I/RinTest ( 6675): T 270 done 338 ms
+12-22 13:33:06.359 I/RinTest ( 6675): T 271 Краски и жидкости|Капля мёда
+12-22 13:33:06.786 I/RinTest ( 6675): T 271 done 427 ms
+12-22 13:33:06.786 I/RinTest ( 6675): T 272 Краски и жидкости|Чернила по бумаге
+12-22 13:33:07.094 I/RinTest ( 6675): T 272 done 308 ms
+12-22 13:33:07.094 I/RinTest ( 6675): T 273 Краски и жидкости|Лавовая лампа
+12-22 13:33:07.349 I/RinTest ( 6675): T 273 done 254 ms
+12-22 13:33:07.349 I/RinTest ( 6675): T 274 Краски и жидкости|Таяние
+12-22 13:33:07.666 I/RinTest ( 6675): T 274 done 317 ms
+12-22 13:33:07.666 I/RinTest ( 6675): T 275 Краски и жидкости|Мрамор эбру
+12-22 13:33:07.881 I/RinTest ( 6675): T 275 done 215 ms
+12-22 13:33:07.881 I/RinTest ( 6675): T 276 Краски и жидкости|Восковые мелки
+12-22 13:33:08.423 I/RinTest ( 6675): T 276 done 542 ms
+12-22 13:33:08.423 I/RinTest ( 6675): T 277 Краски и жидкости|Спиральное слияние
+12-22 13:33:08.785 I/RinTest ( 6675): T 277 done 362 ms
+12-22 13:33:08.786 I/RinTest ( 6675): T 278 Краски и жидкости|Лаковый мазок
+12-22 13:33:09.145 I/RinTest ( 6675): T 278 done 359 ms
+12-22 13:33:09.145 I/RinTest ( 6675): T 279 Краски и жидкости|Заливка краской
+12-22 13:33:09.394 I/RinTest ( 6675): T 279 done 249 ms
+12-22 13:33:09.394 I/RinTest ( 6675): T 280 Краски и жидкости|Мыльная капля
+12-22 13:33:09.718 I/RinTest ( 6675): T 280 done 324 ms
+12-22 13:33:09.718 I/RinTest ( 6675): T 281 Краски и жидкости|Мыльная плёнка
+12-22 13:33:10.022 I/RinTest ( 6675): T 281 done 304 ms
+12-22 13:33:10.022 I/RinTest ( 6675): T 282 Краски и жидкости|Брызги краски
+12-22 13:33:10.651 I/RinTest ( 6675): T 282 done 629 ms
+12-22 13:33:10.652 I/RinTest ( 6675): T 283 Краски и жидкости|Цветные реки
+12-22 13:33:10.913 I/RinTest ( 6675): T 283 done 261 ms
+12-22 13:33:10.914 I/RinTest ( 6675): T 284 Краски и жидкости|Акварель
+12-22 13:33:12.300 I/RinTest ( 6675): T 284 done 1386 ms
+12-22 13:33:12.300 I/RinTest ( 6675): T 285 Краски и жидкости|Пропитка
+12-22 13:33:12.815 I/RinTest ( 6675): T 285 done 515 ms
+12-22 13:33:12.815 I/RinTest ( 6675): T 286 Фигуры и шторки|Лепестки диафрагмы
+12-22 13:33:13.002 I/RinTest ( 6675): T 286 done 186 ms
+12-22 13:33:13.002 I/RinTest ( 6675): T 287 Фигуры и шторки|Стрела
+12-22 13:33:13.302 I/RinTest ( 6675): T 287 done 300 ms
+12-22 13:33:13.302 I/RinTest ( 6675): T 288 Фигуры и шторки|Атомы
+12-22 13:33:13.698 I/RinTest ( 6675): T 288 done 396 ms
+12-22 13:33:13.698 I/RinTest ( 6675): T 289 Фигуры и шторки|Ленты навстречу
+12-22 13:33:13.941 I/RinTest ( 6675): T 289 done 243 ms
+12-22 13:33:13.941 I/RinTest ( 6675): T 290 Фигуры и шторки|Завитки волн
+12-22 13:33:14.194 I/RinTest ( 6675): T 290 done 253 ms
+12-22 13:33:14.195 I/RinTest ( 6675): T 291 Фигуры и шторки|Бабочка-бант
+12-22 13:33:14.536 I/RinTest ( 6675): T 291 done 341 ms
+12-22 13:33:14.536 I/RinTest ( 6675): T 292 Фигуры и шторки|Коса
+12-22 13:33:15.465 I/RinTest ( 6675): T 292 done 929 ms
+12-22 13:33:15.465 I/RinTest ( 6675): T 293 Фигуры и шторки|Круговой взрыв
+12-22 13:33:15.761 I/RinTest ( 6675): T 293 done 296 ms
+12-22 13:33:15.761 I/RinTest ( 6675): T 294 Фигуры и шторки|Ирис
+12-22 13:33:15.929 I/RinTest ( 6675): T 294 done 168 ms
+12-22 13:33:15.929 I/RinTest ( 6675): T 295 Фигуры и шторки|Пузыри-круги
+12-22 13:33:16.254 I/RinTest ( 6675): T 295 done 325 ms
+12-22 13:33:16.254 I/RinTest ( 6675): T 296 Фигуры и шторки|Циферблат
+12-22 13:33:16.391 I/RinTest ( 6675): T 296 done 137 ms
+12-22 13:33:16.392 I/RinTest ( 6675): T 297 Фигуры и шторки|Подъём занавеса
+12-22 13:33:16.605 I/RinTest ( 6675): T 297 done 213 ms
+12-22 13:33:16.605 I/RinTest ( 6675): T 298 Фигуры и шторки|Театральный занавес
+12-22 13:33:16.811 I/RinTest ( 6675): T 298 done 206 ms
+12-22 13:33:16.811 I/RinTest ( 6675): T 299 Фигуры и шторки|Дуга
+12-22 13:33:17.000 I/RinTest ( 6675): T 299 done 189 ms
+12-22 13:33:17.000 I/RinTest ( 6675): T 300 Фигуры и шторки|Узоры звука
+12-22 13:33:17.270 I/RinTest ( 6675): T 300 done 270 ms
+12-22 13:33:17.271 I/RinTest ( 6675): transition 300 of 420
+12-22 13:33:17.271 I/RinTest ( 6675): T 301 Фигуры и шторки|Моргание
+12-22 13:33:17.541 I/RinTest ( 6675): T 301 done 269 ms
+12-22 13:33:17.541 I/RinTest ( 6675): T 302 Фигуры и шторки|Распахнутый овал
+12-22 13:33:17.822 I/RinTest ( 6675): T 302 done 281 ms
+12-22 13:33:17.822 I/RinTest ( 6675): T 303 Фигуры и шторки|Золотая спираль
+12-22 13:33:18.108 I/RinTest ( 6675): T 303 done 286 ms
+12-22 13:33:18.108 I/RinTest ( 6675): T 304 Фигуры и шторки|Большое сердце
+12-22 13:33:18.353 I/RinTest ( 6675): T 304 done 245 ms
+12-22 13:33:18.353 I/RinTest ( 6675): T 305 Фигуры и шторки|Лабиринт
+12-22 13:33:18.622 I/RinTest ( 6675): T 305 done 269 ms
+12-22 13:33:18.622 I/RinTest ( 6675): T 306 Фигуры и шторки|Замочная скважина
+12-22 13:33:18.912 I/RinTest ( 6675): T 306 done 290 ms
+12-22 13:33:18.912 I/RinTest ( 6675): T 307 Фигуры и шторки|Плазменный шар
+12-22 13:33:19.226 I/RinTest ( 6675): T 307 done 314 ms
+12-22 13:33:19.226 I/RinTest ( 6675): T 308 Фигуры и шторки|Радар
+12-22 13:33:19.499 I/RinTest ( 6675): T 308 done 273 ms
+12-22 13:33:19.499 I/RinTest ( 6675): T 309 Фигуры и шторки|Вращающиеся кольца
+12-22 13:33:19.904 I/RinTest ( 6675): T 309 done 405 ms
+12-22 13:33:19.904 I/RinTest ( 6675): T 310 Фигуры и шторки|Кольца
+12-22 13:33:20.133 I/RinTest ( 6675): T 310 done 228 ms
+12-22 13:33:20.133 I/RinTest ( 6675): T 311 Фигуры и шторки|Зубцы
+12-22 13:33:20.341 I/RinTest ( 6675): T 311 done 208 ms
+12-22 13:33:20.341 I/RinTest ( 6675): T 312 Фигуры и шторки|Удар клинка
+12-22 13:33:20.706 I/RinTest ( 6675): T 312 done 365 ms
+12-22 13:33:20.706 I/RinTest ( 6675): T 313 Фигуры и шторки|Линии скорости
+12-22 13:33:20.986 I/RinTest ( 6675): T 313 done 280 ms
+12-22 13:33:20.986 I/RinTest ( 6675): T 314 Фигуры и шторки|Спираль из центра
+12-22 13:33:21.150 I/RinTest ( 6675): T 314 done 164 ms
+12-22 13:33:21.151 I/RinTest ( 6675): T 315 Фигуры и шторки|Ретро-дуги
+12-22 13:33:22.038 I/RinTest ( 6675): T 315 done 887 ms
+12-22 13:33:22.038 I/RinTest ( 6675): T 316 Фигуры и шторки|Золотая рыбка
+12-22 13:33:22.503 I/RinTest ( 6675): T 316 done 465 ms
+12-22 13:33:22.503 I/RinTest ( 6675): T 317 Фигуры и шторки|Бархатный занавес
+12-22 13:33:22.789 I/RinTest ( 6675): T 317 done 285 ms
+12-22 13:33:22.789 I/RinTest ( 6675): T 318 Фигуры и шторки|Зонтик
+12-22 13:33:23.269 I/RinTest ( 6675): T 318 done 479 ms
+12-22 13:33:23.269 I/RinTest ( 6675): T 319 Фигуры и шторки|Пересечение кругов
+12-22 13:33:23.508 I/RinTest ( 6675): T 319 done 239 ms
+12-22 13:33:23.508 I/RinTest ( 6675): T 320 Мозаика и стекло|Накрытие блоками
+12-22 13:33:23.983 I/RinTest ( 6675): T 320 done 475 ms
+12-22 13:33:23.983 I/RinTest ( 6675): T 321 Мозаика и стекло|Коробочки
+12-22 13:33:24.341 I/RinTest ( 6675): T 321 done 358 ms
+12-22 13:33:24.341 I/RinTest ( 6675): T 322 Мозаика и стекло|Мишени
+12-22 13:33:24.845 I/RinTest ( 6675): T 322 done 504 ms
+12-22 13:33:24.845 I/RinTest ( 6675): T 323 Мозаика и стекло|Картинки-клетки
+12-22 13:33:25.083 I/RinTest ( 6675): T 323 done 237 ms
+12-22 13:33:25.083 I/RinTest ( 6675): T 324 Мозаика и стекло|Живые клетки
+12-22 13:33:25.388 I/RinTest ( 6675): T 324 done 305 ms
+12-22 13:33:25.388 I/RinTest ( 6675): T 325 Мозаика и стекло|Комикс
+12-22 13:33:26.062 I/RinTest ( 6675): T 325 done 674 ms
+12-22 13:33:26.062 I/RinTest ( 6675): T 326 Мозаика и стекло|Кубизм
+12-22 13:33:26.463 I/RinTest ( 6675): T 326 done 401 ms
+12-22 13:33:26.463 I/RinTest ( 6675): T 327 Мозаика и стекло|Каскад дисков
+12-22 13:33:26.705 I/RinTest ( 6675): T 327 done 242 ms
+12-22 13:33:26.705 I/RinTest ( 6675): T 328 Мозаика и стекло|Пятнашки
+12-22 13:33:27.394 I/RinTest ( 6675): T 328 done 689 ms
+12-22 13:33:27.394 I/RinTest ( 6675): T 329 Мозаика и стекло|Эквалайзер
+12-22 13:33:27.668 I/RinTest ( 6675): T 329 done 274 ms
+12-22 13:33:27.668 I/RinTest ( 6675): T 330 Мозаика и стекло|Витражное стекло
+12-22 13:33:28.137 I/RinTest ( 6675): T 330 done 469 ms
+12-22 13:33:28.138 I/RinTest ( 6675): T 331 Мозаика и стекло|Силовое поле
+12-22 13:33:28.584 I/RinTest ( 6675): T 331 done 446 ms
+12-22 13:33:28.584 I/RinTest ( 6675): T 332 Мозаика и стекло|Переворот сетки
+12-22 13:33:29.026 I/RinTest ( 6675): T 332 done 442 ms
+12-22 13:33:29.026 I/RinTest ( 6675): T 333 Мозаика и стекло|Соты
+12-22 13:33:29.253 I/RinTest ( 6675): T 333 done 227 ms
+12-22 13:33:29.253 I/RinTest ( 6675): T 334 Мозаика и стекло|Мёд в сотах
+12-22 13:33:29.507 I/RinTest ( 6675): T 334 done 254 ms
+12-22 13:33:29.508 I/RinTest ( 6675): T 335 Мозаика и стекло|Гиперболическая мозаика
+12-22 13:33:29.835 I/RinTest ( 6675): T 335 done 327 ms
+12-22 13:33:29.835 I/RinTest ( 6675): T 336 Мозаика и стекло|Складной ирис
+12-22 13:33:30.076 I/RinTest ( 6675): T 336 done 241 ms
+12-22 13:33:30.076 I/RinTest ( 6675): T 337 Мозаика и стекло|Пазл вразлёт
+12-22 13:33:30.986 I/RinTest ( 6675): T 337 done 910 ms
+12-22 13:33:30.986 I/RinTest ( 6675): T 338 Мозаика и стекло|Журнальная сетка
+12-22 13:33:31.343 I/RinTest ( 6675): T 338 done 357 ms
+12-22 13:33:31.343 I/RinTest ( 6675): T 339 Мозаика и стекло|Светодиодный экран
+12-22 13:33:31.610 I/RinTest ( 6675): T 339 done 267 ms
+12-22 13:33:31.610 I/RinTest ( 6675): T 340 Мозаика и стекло|Микроблоки
+12-22 13:33:31.816 I/RinTest ( 6675): T 340 done 206 ms
+12-22 13:33:31.816 I/RinTest ( 6675): T 341 Мозаика и стекло|Осыпание камней
+12-22 13:33:33.036 I/RinTest ( 6675): T 341 done 1220 ms
+12-22 13:33:33.036 I/RinTest ( 6675): T 342 Мозаика и стекло|Плитки Пенроуза
+12-22 13:33:33.286 I/RinTest ( 6675): T 342 done 250 ms
+12-22 13:33:33.286 I/RinTest ( 6675): T 343 Мозаика и стекло|Живая сеть
+12-22 13:33:33.718 I/RinTest ( 6675): T 343 done 432 ms
+12-22 13:33:33.718 I/RinTest ( 6675): T 344 Мозаика и стекло|Призмы
+12-22 13:33:33.971 I/RinTest ( 6675): T 344 done 253 ms
+12-22 13:33:33.972 I/RinTest ( 6675): T 345 Мозаика и стекло|Пазл
+12-22 13:33:34.478 I/RinTest ( 6675): T 345 done 507 ms
+12-22 13:33:34.478 I/RinTest ( 6675): T 346 Мозаика и стекло|Разбитое и собранное
+12-22 13:33:34.979 I/RinTest ( 6675): T 346 done 501 ms
+12-22 13:33:34.979 I/RinTest ( 6675): T 347 Мозаика и стекло|Рифлёное стекло
+12-22 13:33:35.244 I/RinTest ( 6675): T 347 done 265 ms
+12-22 13:33:35.244 I/RinTest ( 6675): T 348 Мозаика и стекло|Пайетки
+12-22 13:33:36.341 I/RinTest ( 6675): T 348 done 1097 ms
+12-22 13:33:36.341 I/RinTest ( 6675): T 349 Мозаика и стекло|Игровые барабаны
+12-22 13:33:36.623 I/RinTest ( 6675): T 349 done 282 ms
+12-22 13:33:36.623 I/RinTest ( 6675): T 350 Мозаика и стекло|Деление плиток
+12-22 13:33:37.010 I/RinTest ( 6675): T 350 done 386 ms
+12-22 13:33:37.010 I/RinTest ( 6675): transition 350 of 420
+12-22 13:33:37.010 I/RinTest ( 6675): T 351 Мозаика и стекло|Нарезка на ленты
+12-22 13:33:37.271 I/RinTest ( 6675): T 351 done 260 ms
+12-22 13:33:37.271 I/RinTest ( 6675): T 352 Движение и зум|Песочные часы
+12-22 13:33:37.496 I/RinTest ( 6675): T 352 done 224 ms
+12-22 13:33:37.496 I/RinTest ( 6675): T 353 Движение и зум|Отскок снизу
+12-22 13:33:37.671 I/RinTest ( 6675): T 353 done 175 ms
+12-22 13:33:37.671 I/RinTest ( 6675): T 354 Движение и зум|Центрифуга
+12-22 13:33:38.001 I/RinTest ( 6675): T 354 done 330 ms
+12-22 13:33:38.001 I/RinTest ( 6675): T 355 Движение и зум|Перетекание
+12-22 13:33:38.164 I/RinTest ( 6675): T 355 done 163 ms
+12-22 13:33:38.165 I/RinTest ( 6675): T 356 Движение и зум|Коленвал
+12-22 13:33:38.697 I/RinTest ( 6675): T 356 done 532 ms
+12-22 13:33:38.697 I/RinTest ( 6675): T 357 Движение и зум|Расфокус
+12-22 13:33:38.973 I/RinTest ( 6675): T 357 done 276 ms
+12-22 13:33:38.973 I/RinTest ( 6675): T 358 Движение и зум|Эхо-сдвиг
+12-22 13:33:39.320 I/RinTest ( 6675): T 358 done 347 ms
+12-22 13:33:39.320 I/RinTest ( 6675): T 359 Движение и зум|Зеркальный поворот
+12-22 13:33:39.628 I/RinTest ( 6675): T 359 done 308 ms
+12-22 13:33:39.628 I/RinTest ( 6675): T 360 Движение и зум|Рыбий глаз
+12-22 13:33:39.795 I/RinTest ( 6675): T 360 done 166 ms
+12-22 13:33:39.795 I/RinTest ( 6675): T 361 Движение и зум|Гравитационная линза
+12-22 13:33:40.044 I/RinTest ( 6675): T 361 done 249 ms
+12-22 13:33:40.044 I/RinTest ( 6675): T 362 Движение и зум|Выпуклое стекло
+12-22 13:33:40.297 I/RinTest ( 6675): T 362 done 253 ms
+12-22 13:33:40.297 I/RinTest ( 6675): T 363 Движение и зум|Линза
+12-22 13:33:40.594 I/RinTest ( 6675): T 363 done 297 ms
+12-22 13:33:40.594 I/RinTest ( 6675): T 364 Движение и зум|Параллакс
+12-22 13:33:40.874 I/RinTest ( 6675): T 364 done 280 ms
+12-22 13:33:40.874 I/RinTest ( 6675): T 365 Движение и зум|Притяжение
+12-22 13:33:41.362 I/RinTest ( 6675): T 365 done 488 ms
+12-22 13:33:41.362 I/RinTest ( 6675): T 366 Движение и зум|Квадраты вразлёт
+12-22 13:33:41.670 I/RinTest ( 6675): T 366 done 308 ms
+12-22 13:33:41.670 I/RinTest ( 6675): T 367 Движение и зум|Круги на воде
+12-22 13:33:41.810 I/RinTest ( 6675): T 367 done 140 ms
+12-22 13:33:41.810 I/RinTest ( 6675): T 368 Движение и зум|Исчезающий поворот
+12-22 13:33:42.022 I/RinTest ( 6675): T 368 done 212 ms
+12-22 13:33:42.022 I/RinTest ( 6675): T 369 Движение и зум|Сальто
+12-22 13:33:42.307 I/RinTest ( 6675): T 369 done 285 ms
+12-22 13:33:42.307 I/RinTest ( 6675): T 370 Движение и зум|Перетяжка
+12-22 13:33:42.579 I/RinTest ( 6675): T 370 done 272 ms
+12-22 13:33:42.579 I/RinTest ( 6675): T 371 Движение и зум|Мяч
+12-22 13:33:42.856 I/RinTest ( 6675): T 371 done 277 ms
+12-22 13:33:42.856 I/RinTest ( 6675): T 372 Движение и зум|Юла
+12-22 13:33:43.386 I/RinTest ( 6675): T 372 done 530 ms
+12-22 13:33:43.386 I/RinTest ( 6675): T 373 Движение и зум|Обмен местами
+12-22 13:33:43.672 I/RinTest ( 6675): T 373 done 286 ms
+12-22 13:33:43.673 I/RinTest ( 6675): T 374 Движение и зум|Водоворот
+12-22 13:33:43.868 I/RinTest ( 6675): T 374 done 196 ms
+12-22 13:33:43.868 I/RinTest ( 6675): T 375 Движение и зум|Крутой вираж
+12-22 13:33:44.220 I/RinTest ( 6675): T 375 done 352 ms
+12-22 13:33:44.220 I/RinTest ( 6675): T 376 Движение и зум|Гиперпрыжок
+12-22 13:33:44.677 I/RinTest ( 6675): T 376 done 457 ms
+12-22 13:33:44.677 I/RinTest ( 6675): T 377 Движение и зум|Резкий поворот камеры
+12-22 13:33:44.882 I/RinTest ( 6675): T 377 done 205 ms
+12-22 13:33:44.883 I/RinTest ( 6675): T 378 Движение и зум|Кротовая нора
+12-22 13:33:45.312 I/RinTest ( 6675): T 378 done 429 ms
+12-22 13:33:45.312 I/RinTest ( 6675): T 379 Движение и зум|Уменьшающийся слайд
+12-22 13:33:45.485 I/RinTest ( 6675): T 379 done 173 ms
+12-22 13:33:45.485 I/RinTest ( 6675): T 380 Кино и фото|Проявка
+12-22 13:33:45.687 I/RinTest ( 6675): T 380 done 202 ms
+12-22 13:33:45.687 I/RinTest ( 6675): T 381 Кино и фото|Привыкание глаз
+12-22 13:33:45.889 I/RinTest ( 6675): T 381 done 202 ms
+12-22 13:33:45.890 I/RinTest ( 6675): T 382 Кино и фото|Дуотон
+12-22 13:33:46.089 I/RinTest ( 6675): T 382 done 199 ms
+12-22 13:33:46.089 I/RinTest ( 6675): T 383 Кино и фото|Обморок
+12-22 13:33:46.406 I/RinTest ( 6675): T 383 done 317 ms
+12-22 13:33:46.406 I/RinTest ( 6675): T 384 Кино и фото|Плёночное растворение
+12-22 13:33:46.600 I/RinTest ( 6675): T 384 done 194 ms
+12-22 13:33:46.600 I/RinTest ( 6675): T 385 Кино и фото|Обратный отсчёт
+12-22 13:33:47.190 I/RinTest ( 6675): T 385 done 590 ms
+12-22 13:33:47.190 I/RinTest ( 6675): T 386 Кино и фото|Киноплёнка
+12-22 13:33:47.505 I/RinTest ( 6675): T 386 done 315 ms
+12-22 13:33:47.505 I/RinTest ( 6675): T 387 Кино и фото|Хлопушка
+12-22 13:33:47.800 I/RinTest ( 6675): T 387 done 295 ms
+12-22 13:33:47.800 I/RinTest ( 6675): T 388 Кино и фото|Проявление снимка
+12-22 13:33:47.990 I/RinTest ( 6675): T 388 done 190 ms
+12-22 13:33:47.990 I/RinTest ( 6675): T 389 Кино и фото|Ксерокс
+12-22 13:33:48.332 I/RinTest ( 6675): T 389 done 342 ms
+12-22 13:33:48.332 I/RinTest ( 6675): T 390 Кино и фото|Пуантилизм
+12-22 13:33:48.798 I/RinTest ( 6675): T 390 done 466 ms
+12-22 13:33:48.798 I/RinTest ( 6675): T 391 Кино и фото|Проектор
+12-22 13:33:49.065 I/RinTest ( 6675): T 391 done 267 ms
+12-22 13:33:49.065 I/RinTest ( 6675): T 392 Кино и фото|Подиум
+12-22 13:33:49.554 I/RinTest ( 6675): T 392 done 489 ms
+12-22 13:33:49.554 I/RinTest ( 6675): T 393 Кино и фото|Карандашный набросок
+12-22 13:33:49.952 I/RinTest ( 6675): T 393 done 398 ms
+12-22 13:33:49.952 I/RinTest ( 6675): T 394 Кино и фото|Диапроектор
+12-22 13:33:50.329 I/RinTest ( 6675): T 394 done 377 ms
+12-22 13:33:50.329 I/RinTest ( 6675): T 395 Кино и фото|Моментальное фото
+12-22 13:33:50.624 I/RinTest ( 6675): T 395 done 295 ms
+12-22 13:33:50.624 I/RinTest ( 6675): T 396 Кино и фото|Покадровая анимация
+12-22 13:33:51.177 I/RinTest ( 6675): T 396 done 553 ms
+12-22 13:33:51.177 I/RinTest ( 6675): T 397 Кино и фото|Стопка снимков
+12-22 13:33:51.494 I/RinTest ( 6675): T 397 done 317 ms
+12-22 13:33:51.494 I/RinTest ( 6675): T 398 Кино и фото|Гризайль
+12-22 13:33:51.795 I/RinTest ( 6675): T 398 done 301 ms
+12-22 13:33:51.795 I/RinTest ( 6675): T 399 Кино и фото|Газетный растр
+12-22 13:33:52.105 I/RinTest ( 6675): T 399 done 310 ms
+12-22 13:33:52.105 I/RinTest ( 6675): T 400 Кино и фото|Шелкография
+12-22 13:33:52.532 I/RinTest ( 6675): T 400 done 427 ms
+12-22 13:33:52.532 I/RinTest ( 6675): transition 400 of 420
+12-22 13:33:52.532 I/RinTest ( 6675): T 401 Цифровые и ретро|Стерео 3D
+12-22 13:33:52.829 I/RinTest ( 6675): T 401 done 297 ms
+12-22 13:33:52.829 I/RinTest ( 6675): T 402 Цифровые и ретро|Символы
+12-22 13:33:53.394 I/RinTest ( 6675): T 402 done 565 ms
+12-22 13:33:53.394 I/RinTest ( 6675): T 403 Цифровые и ретро|Битые байты
+12-22 13:33:53.673 I/RinTest ( 6675): T 403 done 279 ms
+12-22 13:33:53.674 I/RinTest ( 6675): T 404 Цифровые и ретро|Чертёж
+12-22 13:33:54.026 I/RinTest ( 6675): T 404 done 352 ms
+12-22 13:33:54.026 I/RinTest ( 6675): T 405 Цифровые и ретро|Загрузка
+12-22 13:33:54.205 I/RinTest ( 6675): T 405 done 179 ms
+12-22 13:33:54.205 I/RinTest ( 6675): T 406 Цифровые и ретро|Цифровой дождь
+12-22 13:33:54.586 I/RinTest ( 6675): T 406 done 381 ms
+12-22 13:33:54.586 I/RinTest ( 6675): T 407 Цифровые и ретро|Матричная печать
+12-22 13:33:54.811 I/RinTest ( 6675): T 407 done 225 ms
+12-22 13:33:54.811 I/RinTest ( 6675): T 408 Цифровые и ретро|Светящиеся контуры
+12-22 13:33:55.150 I/RinTest ( 6675): T 408 done 338 ms
+12-22 13:33:55.150 I/RinTest ( 6675): T 409 Цифровые и ретро|Сбой памяти
+12-22 13:33:55.424 I/RinTest ( 6675): T 409 done 274 ms
+12-22 13:33:55.424 I/RinTest ( 6675): T 410 Цифровые и ретро|Смещение сигнала
+12-22 13:33:55.746 I/RinTest ( 6675): T 410 done 322 ms
+12-22 13:33:55.746 I/RinTest ( 6675): T 411 Цифровые и ретро|Голограмма
+12-22 13:33:56.145 I/RinTest ( 6675): T 411 done 398 ms
+12-22 13:33:56.145 I/RinTest ( 6675): T 412 Цифровые и ретро|Срыв развёртки
+12-22 13:33:56.440 I/RinTest ( 6675): T 412 done 295 ms
+12-22 13:33:56.440 I/RinTest ( 6675): T 413 Цифровые и ретро|Сапёр
+12-22 13:33:56.946 I/RinTest ( 6675): T 413 done 506 ms
+12-22 13:33:56.946 I/RinTest ( 6675): T 414 Цифровые и ретро|Осциллограф
+12-22 13:33:57.270 I/RinTest ( 6675): T 414 done 324 ms
+12-22 13:33:57.270 I/RinTest ( 6675): T 415 Цифровые и ретро|Датамош
+12-22 13:33:57.877 I/RinTest ( 6675): T 415 done 607 ms
+12-22 13:33:57.877 I/RinTest ( 6675): T 416 Цифровые и ретро|Нет сигнала
+12-22 13:33:58.067 I/RinTest ( 6675): T 416 done 190 ms
+12-22 13:33:58.067 I/RinTest ( 6675): T 417 Цифровые и ретро|Прокрутка кадра
+12-22 13:33:58.250 I/RinTest ( 6675): T 417 done 183 ms
+12-22 13:33:58.250 I/RinTest ( 6675): T 418 Цифровые и ретро|Помехи
+12-22 13:33:58.449 I/RinTest ( 6675): T 418 done 199 ms
+12-22 13:33:58.450 I/RinTest ( 6675): T 419 Цифровые и ретро|Перемотка кассеты
+12-22 13:33:58.872 I/RinTest ( 6675): T 419 done 422 ms
+12-22 13:33:58.879 I/RinTest ( 6675): effect variants: 14
+12-22 13:35:19.336 I/RinTest ( 6675): effect 0 Зима|Лёгкий снежок of 14
+12-22 13:36:28.820 I/RinTest ( 6675): effect 1 Новый год|Золотое боке of 14
+12-22 13:37:42.092 I/RinTest ( 6675): effect 2 Весна|Капель of 14
+12-22 13:38:59.764 I/RinTest ( 6675): effect 3 Отдых|Воздушные шары of 14
+12-22 13:40:18.726 I/RinTest ( 6675): effect 4 Любовь|Неоновое сердце of 14
+12-22 13:41:29.122 I/RinTest ( 6675): effect 5 Кино|Мелодрама of 14
+12-22 13:42:43.583 I/RinTest ( 6675): effect 6 Природа|Пустыня of 14
+12-22 13:43:56.545 I/RinTest ( 6675): effect 7 Боке и сияние|Сотовое боке of 14
+12-22 13:45:04.270 I/RinTest ( 6675): effect 8 Небо и космос|Звёздная пыль of 14
+12-22 13:46:25.690 I/RinTest ( 6675): effect 9 Стихии|Огонь снизу of 14
+12-22 13:47:41.644 I/RinTest ( 6675): effect 10 Сцена и клуб|Ретрофутуризм of 14
+12-22 13:48:46.455 I/RinTest ( 6675): effect 11 Зеркала и линзы|Калейдоскоп of 14
+12-22 13:50:04.348 I/RinTest ( 6675): effect 12 Неон и цифра|Тепловизор of 14
+12-22 13:51:15.617 I/RinTest ( 6675): effect 13 Цвет кино|Градиент рассвет of 14
+12-22 13:51:17.288 I/RinVM   ( 7027): app started, Google sdk_gphone64_x86_64, Android 34
