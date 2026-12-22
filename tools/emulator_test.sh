@@ -10,11 +10,11 @@ adb shell pm grant com.rin.videomaker android.permission.POST_NOTIFICATIONS
 run() { timeout "$1" adb shell am instrument -w -e class "com.rin.videomaker.SelfTest#$2" com.rin.videomaker.test/androidx.test.runner.AndroidJUnitRunner | tee "ci-out/$3"; }
 # the software emulator is sometimes too slow to launch the screen: one retry
 # the app itself first: export, screens, rotated video
-run 900 b_exportPhotosAndVideo,com.rin.videomaker.SelfTest#c_screens,com.rin.videomaker.SelfTest#d_rotatedVideoAndPhotoStayUpright test.txt
+run 600 c_screens test_c.txt
+run 900 b_exportPhotosAndVideo,com.rin.videomaker.SelfTest#d_rotatedVideoAndPhotoStayUpright test.txt
 for n in 1_main 2_transitions 3_effects 4_export 5_style 6_progress 7_done; do
   adb exec-out run-as com.rin.videomaker cat files/shot_$n.png > ci-out/shot_$n.png
 done
-grep -q "^OK (" ci-out/test.txt || { run 900 b_exportPhotosAndVideo,com.rin.videomaker.SelfTest#c_screens,com.rin.videomaker.SelfTest#d_rotatedVideoAndPhotoStayUpright test.txt; for n in 1_main 2_transitions 3_effects 4_export 5_style 6_progress 7_done; do adb exec-out run-as com.rin.videomaker cat files/shot_$n.png > ci-out/shot_$n.png; done; }
 # then every transition and effect
 run 2400 a_catalogAndShaders shaders.txt
 # the release APK must install and start too
@@ -23,4 +23,4 @@ adb install app/build/outputs/apk/release/app-release.apk || exit 1
 adb shell am start -W -n com.rin.videomaker/.MainActivity
 sleep 5
 adb shell pidof com.rin.videomaker || { echo "release app is not running" | tee -a ci-out/test.txt; exit 1; }
-grep -q "^OK (" ci-out/test.txt && grep -q "^OK (" ci-out/shaders.txt
+grep -q "^OK (" ci-out/test_c.txt && grep -q "^OK (" ci-out/test.txt && grep -q "^OK (" ci-out/shaders.txt
