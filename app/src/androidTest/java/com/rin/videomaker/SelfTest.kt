@@ -258,7 +258,10 @@ class SelfTest {
         shot("1_main")
         click("Переходы"); click("Куб вправо"); shot("2_transitions")
         click("Эффекты"); click("Метель"); shot("3_effects")
-        click("▶"); Thread.sleep(1000)
+        // the effect preview is already playing; let it run to its end
+        Thread.sleep(1500)
+        inst.runOnMainSync { find(activity.window.decorView, "▶")?.performClick() }
+        Thread.sleep(1000)
         click("Сохранить видео"); shot("4_export")
         // save through the real button and the background service
         inst.runOnMainSync { findDialogButton("Создать видео").performClick() }
