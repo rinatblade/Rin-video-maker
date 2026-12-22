@@ -18,6 +18,7 @@ import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
+import android.provider.MediaStore
 import android.text.Editable
 import android.text.TextWatcher
 import android.util.LruCache
@@ -216,7 +217,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
         texture = TextureView(this).apply { surfaceTextureListener = this@MainActivity; setOnClickListener { player.toggle() } }
         previewBox.addView(texture, FrameLayout.LayoutParams(-1, -1, Gravity.CENTER))
         emptyHint = label("＋\nДобавить фото и видео", 18f, theme.accent).apply {
-            gravity = Gravity.CENTER; setOnClickListener { pickMedia() }
+            gravity = Gravity.CENTER; setOnClickListener { pickGallery() }
         }
         previewBox.addView(emptyHint, FrameLayout.LayoutParams(-1, -1))
         root.addView(previewBox, LinearLayout.LayoutParams(-1, (resources.displayMetrics.heightPixels * 0.31f).toInt()))
@@ -319,7 +320,8 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
             strip.addView(cell, LinearLayout.LayoutParams(dp(72), dp(60)))
             thumbnail(c, img)
         }
-        strip.addView(button("＋ Файлы", project.clips.isEmpty()) { pickMedia() }, LinearLayout.LayoutParams(-2, dp(60)).apply { leftMargin = dp(8) })
+        strip.addView(button("＋ Галерея", project.clips.isEmpty()) { pickGallery() }, LinearLayout.LayoutParams(-2, dp(60)).apply { leftMargin = dp(8) })
+        strip.addView(button("＋ Файлы") { pickMedia() }, LinearLayout.LayoutParams(-2, dp(60)).apply { leftMargin = dp(8) })
     }
 
     private fun thumbnail(c: Clip, view: ImageView) {
@@ -346,8 +348,10 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
     /** Plays the moment where clip i begins so the transition is visible. */
     private fun previewClip(i: Int) {
         val s = project.segments().getOrNull(i) ?: return
-        player.seek(s.startUs - 600_000)
-        player.play()
+        // only the moment of the transition (with a little before and after), not the whole video
+        val from = maxOf(0L, s.startUs - 700_000)
+        val to = if (s.transUs > 0) s.startUs + s.transUs + 700_000 else minOf(s.endUs, s.startUs + 3_000_000)
+        player.playRange(from, minOf(to, project.durationUs()))
     }
 
     private fun buildPanel() {
@@ -358,7 +362,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
         panel.removeAllViews()
         val clip = project.clips.getOrNull(selected)
         if (tab < 3 && clip == null) {
-            panel.addView(label("Нажмите «＋ Файлы», чтобы добавить фото и видео с телефона.", 14f, theme.dim).apply { setPadding(dp(8), dp(16), dp(8), 0) })
+            panel.addView(label("Нажмите «＋ Галерея» или «＋ Файлы», чтобы добавить фото и видео.", 14f, theme.dim).apply { setPadding(dp(8), dp(16), dp(8), 0) })
             return
         }
         when (tab) {
@@ -463,8 +467,11 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
                 val y = panelScroll.scrollY
                 changed()
                 panelScroll.post { panelScroll.scrollTo(0, y) }
-                seekToClip(selected)
-                player.play()
+                project.segments().getOrNull(selected)?.let { s ->
+                    // only this clip, at most a few seconds of it
+                    val from = s.startUs + s.transUs
+                    player.playRange(from, minOf(s.endUs, from + 4_000_000))
+                }
             }
         }, 2)
     }
@@ -717,6 +724,18 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
             .putExtra(Intent.EXTRA_MIME_TYPES, arrayOf("image/*", "video/*"))
             .putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
         startActivityForResult(i, PICK_MEDIA)
+    }
+
+    /** The phone's gallery: the system photo picker on Android 13+, the gallery app chooser before that. */
+    private fun pickGallery() {
+        val i = if (Build.VERSION.SDK_INT >= 33)
+            Intent(MediaStore.ACTION_PICK_IMAGES).putExtra(MediaStore.EXTRA_PICK_IMAGES_MAX, MediaStore.getPickImagesMaxLimit())
+        else
+            Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
+                .putExtra(Intent.EXTRA_MIME_TYPES, arrayOf("image/*", "video/*"))
+                .putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
+        try { startActivityForResult(i, PICK_MEDIA) }
+        catch (e: ActivityNotFoundException) { pickMedia() }
     }
 
     private fun pickMusic() {

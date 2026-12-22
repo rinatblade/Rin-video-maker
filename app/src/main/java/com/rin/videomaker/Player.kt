@@ -23,6 +23,7 @@ class Player(private val context: Context) {
     private var height = 0
     private var project = Project()
     private var positionUs = 0L
+    private var stopAtUs = -1L   // preview of one part: stop here
     private var audio: AudioRun? = null
     @Volatile var playing = false
         private set
@@ -86,6 +87,14 @@ class Player(private val context: Context) {
             if (!playing) return
             val total = project.durationUs()
             positionUs = audio?.positionUs() ?: positionUs
+            if (stopAtUs in 0..positionUs) {
+                stopAtUs = -1
+                stopAudio()
+                playing = false
+                render()
+                report()
+                return
+            }
             if (positionUs >= total) {
                 positionUs = total
                 stopAudio()
@@ -151,7 +160,19 @@ class Player(private val context: Context) {
         report()
     }
 
+    /** Plays only the part from..to and stops there. */
+    fun playRange(fromUs: Long, toUs: Long) = gl.post {
+        if (project.clips.isEmpty()) return@post
+        positionUs = fromUs.coerceIn(0, project.durationUs())
+        stopAtUs = toUs
+        playing = true
+        startAudio()
+        gl.removeCallbacks(loop)
+        gl.post(loop)
+    }
+
     fun play() = gl.post {
+        stopAtUs = -1
         if (project.clips.isEmpty()) return@post
         if (positionUs >= project.durationUs() - 100_000) positionUs = 0
         playing = true
@@ -169,6 +190,7 @@ class Player(private val context: Context) {
     fun toggle() { if (playing) pause() else play() }
 
     fun seek(us: Long) = gl.post {
+        stopAtUs = -1
         positionUs = us.coerceIn(0, project.durationUs())
         if (playing) startAudio()
         render()
