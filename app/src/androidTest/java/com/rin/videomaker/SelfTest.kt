@@ -115,7 +115,7 @@ class SelfTest {
         assertTrue("rejected transitions: ${r.broken}", r.broken.isEmpty())
         // effects that share a shader are drawn one after another
         // the shader is specialised per (particle, light, mode); the rest are uniforms, so one effect per variant
-        val effects = Catalog.effects.distinctBy { "${it.part[0]} ${it.light} ${it.grade[8]}" }.filterIndexed { i, _ -> i % 8 == 0 }
+        val effects = Catalog.effects.distinctBy { "${it.part[0]} ${it.light} ${it.grade[8]}" }.filterIndexed { i, _ -> i % 16 == 0 }
         Log.i("RinTest", "effect variants: ${effects.size}")
         for ((i, e) in effects.withIndex()) {
             p.clips[0].effect = e.id

@@ -11,6 +11,7 @@ run() { timeout "$1" adb shell am instrument -w -e class "com.rin.videomaker.Sel
 # the software emulator is sometimes too slow to launch the screen: one retry
 # the app itself first: export, screens, rotated video
 run 600 c_screens test_c.txt
+grep -q "^OK (" ci-out/test_c.txt || run 600 c_screens test_c.txt
 run 900 b_exportPhotosAndVideo,com.rin.videomaker.SelfTest#d_rotatedVideoAndPhotoStayUpright test.txt
 for n in 1_main 2_transitions 3_effects 4_export 5_style 6_progress 7_done; do
   adb exec-out run-as com.rin.videomaker cat files/shot_$n.png > ci-out/shot_$n.png
