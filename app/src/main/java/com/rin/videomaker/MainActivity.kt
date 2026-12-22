@@ -43,6 +43,7 @@ import kotlin.math.roundToInt
 
 private const val PICK_MEDIA = 1
 private const val PICK_MUSIC = 2
+private const val CHECK_FILE = 3
 private val TABS = listOf("Клип", "Переходы", "Эффекты", "Музыка", "Текст", "Кадр")
 
 class MainActivity : Activity(), TextureView.SurfaceTextureListener {
@@ -80,6 +81,8 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Diag.init(applicationContext)
+        Diag.log("app started, ${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.SDK_INT}")
         Catalog.load(applicationContext)
         theme = Theme.ALL[prefs.getInt("theme", 0).coerceIn(0, Theme.ALL.size - 1)]
         fontIndex = prefs.getInt("font", 0).coerceIn(0, Fonts.ALL.size - 1)
@@ -577,7 +580,8 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
             player.detach()
             build()
         }
-        body.addView(label("Тема оформления (${Theme.ALL.size})", 13f, theme.dim))
+        body.addView(row(button("Диагностика и журнал") { d.dismiss(); diagnostics() }))
+        body.addView(label("Тема оформления (${Theme.ALL.size})", 13f, theme.dim).apply { setPadding(0, dp(8), 0, 0) })
         for (chunk in Theme.ALL.withIndex().chunked(2)) {
             body.addView(row(*chunk.map { (i, t) ->
                 label((if (t === theme) "✓ " else "") + t.name, 13f, t.text).apply {
@@ -608,6 +612,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
         var fps = prefs.getInt("fps", 30)
         var hevc = prefs.getBoolean("hevc", false)
         var maxQ = prefs.getBoolean("maxq", true)
+        var tv = prefs.getBoolean("tv", true)
         val body = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         lateinit var d: Dialog
         fun fill() {
@@ -626,12 +631,14 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
             choice("Кадров в секунду", rates.map { "$it" }, rates.indexOf(fps)) { fps = rates[it] }
             choice("Формат файла", listOf("MP4 H.264", "MP4 H.265"), if (hevc) 1 else 0) { hevc = it == 1 }
             choice("Качество", listOf("Максимум", "Экономно"), if (maxQ) 0 else 1) { maxQ = it == 0 }
-            val set = ExportSettings(side, fps, hevc, maxQ)
+            choice("Совместимость", listOf("Для ТВ и плееров", "Максимум деталей"), if (tv) 0 else 1) { tv = it == 0 }
+            if (tv) body.addView(label("Для ТВ: H.264, не больше Full HD и 30 кадров/с, умеренный битрейт: такой файл открывается почти на любом телевизоре. Для 4K, H.265 и 60 кадров выберите «Максимум деталей».", 12f, theme.dim).apply { setPadding(0, dp(6), 0, 0) })
+            val set = ExportSettings(side, fps, hevc, maxQ, tv)
             val (w, h) = ExportMath.size(project, side)
             val mb = (ExportMath.bitrate(w, h, fps, set) + 320_000.0) / 8 * project.durationUs() / 1e6 / 1e6
             body.addView(label("Кадр $w×$h · длительность ${clock(project.durationUs())} · около ${mb.roundToInt()} МБ\nЗвук: AAC 320 кбит/с", 13f).apply { setPadding(0, dp(10), 0, dp(6)) })
             body.addView(row(button("Отмена") { d.dismiss() }, button("Создать видео", true) {
-                prefs.edit().putInt("side", side).putInt("fps", fps).putBoolean("hevc", hevc).putBoolean("maxq", maxQ).apply()
+                prefs.edit().putInt("side", side).putInt("fps", fps).putBoolean("hevc", hevc).putBoolean("maxq", maxQ).putBoolean("tv", tv).apply()
                 d.dismiss()
                 startExport(set)
             }))
@@ -703,6 +710,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
         if (!done) box.addView(row(button("Отменить") { s.exporter?.cancelled = true }))
         else {
             val uri = s.result
+            if (uri != null) box.addView(row(button("Диагностика") { diagnostics(uri) }))
             if (uri != null) box.addView(row(
                 button("▶ Смотреть", true) { open(Intent(Intent.ACTION_VIEW).setDataAndType(uri, "video/mp4")) },
                 button("Поделиться") {
@@ -710,6 +718,42 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
                 }))
             box.addView(row(button("Закрыть") { closeProgress() }))
         }
+    }
+
+    /** Phone info, codecs, the last saved video and the journal: to look at, copy or send. */
+    private fun diagnostics(last: Uri? = ExportState.result) {
+        val body = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        lateinit var d: Dialog
+        val text = label("Собираю данные…", 11f, theme.dim).apply { setTextIsSelectable(true) }
+        var report = ""
+        fun refresh(file: Uri?) {
+            text.text = "Собираю данные…"
+            worker.execute {
+                report = Diag.report(this, file)
+                main.post { text.text = report.takeLast(6000) }
+            }
+        }
+        body.addView(label("Если видео не открывается на ТВ или что-то не работает: нажмите «Проверить файл», выберите сохранённое видео, затем «Отправить журнал» и пришлите мне.", 12f, theme.dim))
+        body.addView(row(button("Проверить файл") {
+            startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("video/*"), CHECK_FILE)
+            d.dismiss()
+        }, button("Обновить") { refresh(last) }))
+        body.addView(row(button("Копировать", true) {
+            (getSystemService(CLIPBOARD_SERVICE) as android.content.ClipboardManager)
+                .setPrimaryClip(android.content.ClipData.newPlainText("Rin-video maker log", report))
+            toast("Журнал скопирован, вставьте его в сообщение")
+        }, button("Отправить журнал", true) {
+            val u = try { Diag.saveToDownloads(this, report) } catch (e: Exception) { null }
+            val i = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_SUBJECT, "Rin-video maker: журнал")
+            if (u != null) i.putExtra(Intent.EXTRA_STREAM, u) else i.putExtra(Intent.EXTRA_TEXT, report.takeLast(60_000))
+            open(Intent.createChooser(i, "Отправить журнал"))
+            if (u != null) toast("Файл сохранён: Загрузки/Rin-video-maker-log.txt")
+        }))
+        body.addView(row(button("Очистить журнал") { Diag.clear(); refresh(last) }, button("Закрыть") { d.dismiss() }))
+        body.addView(ScrollView(this).apply { addView(text) }, LinearLayout.LayoutParams(-1, dp(300)).apply { topMargin = dp(8) })
+        d = dialog("Диагностика", body)
+        d.show()
+        refresh(last)
     }
 
     private fun open(i: Intent) {
@@ -746,6 +790,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
 
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         if (resultCode != RESULT_OK || data == null) return
+        if (requestCode == CHECK_FILE) { data.data?.let { diagnostics(it) }; return }
         val uris = ArrayList<Uri>()
         data.clipData?.let { c -> for (i in 0 until c.itemCount) uris.add(c.getItemAt(i).uri) } ?: data.data?.let { uris.add(it) }
         uris.forEach {
@@ -755,6 +800,7 @@ class MainActivity : Activity(), TextureView.SurfaceTextureListener {
         worker.execute {
             if (requestCode == PICK_MEDIA) {
                 val clips = uris.mapNotNull { Importer.clip(this, it) }
+                clips.forEach { Diag.log("imported ${if (it.isVideo) "video" else "photo"} ${it.width}x${it.height} ${it.durationMs} ms") }
                 main.post {
                     var id = (project.clips.maxOfOrNull { it.id } ?: 0L)
                     clips.forEach {

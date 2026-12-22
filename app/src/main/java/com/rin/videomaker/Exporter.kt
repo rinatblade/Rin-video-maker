@@ -20,7 +20,8 @@ import kotlin.math.pow
 import kotlin.math.roundToInt
 
 /** shortSide 0 means "as the largest source". */
-data class ExportSettings(val shortSide: Int = 1080, val fps: Int = 30, val hevc: Boolean = false, val maxQuality: Boolean = true)
+data class ExportSettings(val shortSide: Int = 1080, val fps: Int = 30, val hevc: Boolean = false, val maxQuality: Boolean = true,
+                          val tv: Boolean = false)  // tv: plain H.264 High@4.1/4.2, Full HD at most, 30 fps at most, moderate bitrate
 
 object ExportMath {
     fun size(p: Project, shortSide: Int): Pair<Int, Int> {
@@ -40,6 +41,7 @@ object ExportMath {
         var v = 28_000_000.0 * (w.toDouble() * h * fps / (1920.0 * 1080 * 30)).pow(0.8)
         if (set.hevc) v *= 0.65
         if (!set.maxQuality) v *= 0.5
+        if (set.tv) v = minOf(v, if (fps > 30) 20_000_000.0 else 16_000_000.0)
         return v.toInt()
     }
 }
@@ -68,12 +70,14 @@ class Exporter(
     /** Opens the best encoder mode the phone accepts, stepping down only if it refuses. */
     private fun openVideo(): Out {
         val tries = ArrayList<Triple<Int, Int, String>>()   // short side, fps, mime
-        val (fullW, fullH) = ExportMath.size(project, settings.shortSide)
-        val wanted = if (settings.hevc) MediaFormat.MIMETYPE_VIDEO_HEVC else MediaFormat.MIMETYPE_VIDEO_AVC
+        val tv = settings.tv
+        val shortSide = if (tv && (settings.shortSide == 0 || settings.shortSide > 1080)) 1080 else settings.shortSide
+        val (fullW, fullH) = ExportMath.size(project, shortSide)
+        val wanted = if (settings.hevc && !tv) MediaFormat.MIMETYPE_VIDEO_HEVC else MediaFormat.MIMETYPE_VIDEO_AVC
         val side = minOf(fullW, fullH)
         for (s in listOf(side, 1080, 720, 480).filter { it <= side || it == side }.distinct())
-            for (f in listOf(settings.fps, minOf(settings.fps, 30)).distinct())
-                for (m in listOf(wanted, MediaFormat.MIMETYPE_VIDEO_HEVC, MediaFormat.MIMETYPE_VIDEO_AVC).distinct())
+            for (f in listOf(if (tv) minOf(settings.fps, 30) else settings.fps, minOf(settings.fps, 30)).distinct())
+                for (m in (if (tv) listOf(wanted) else listOf(wanted, MediaFormat.MIMETYPE_VIDEO_HEVC, MediaFormat.MIMETYPE_VIDEO_AVC)).distinct())
                     tries.add(Triple(s, f, m))
         var last: Exception? = null
         for ((s, fps, mime) in tries) {
@@ -91,13 +95,29 @@ class Exporter(
                     setInteger(MediaFormat.KEY_COLOR_STANDARD, MediaFormat.COLOR_STANDARD_BT709)
                     setInteger(MediaFormat.KEY_COLOR_RANGE, MediaFormat.COLOR_RANGE_LIMITED)
                     setInteger(MediaFormat.KEY_COLOR_TRANSFER, MediaFormat.COLOR_TRANSFER_SDR_VIDEO)
+                    if (tv && mime == MediaFormat.MIMETYPE_VIDEO_AVC) {
+                        setInteger(MediaFormat.KEY_MAX_B_FRAMES, 0)
+                    }
                 }
-                codec.configure(format, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE)
+                val tvFormat = if (tv && mime == MediaFormat.MIMETYPE_VIDEO_AVC) MediaFormat(format).apply {
+                    setInteger(MediaFormat.KEY_PROFILE, MediaCodecInfo.CodecProfileLevel.AVCProfileHigh)
+                    setInteger(MediaFormat.KEY_LEVEL, if (w.toLong() * h * fps > 1920L * 1088 * 30) MediaCodecInfo.CodecProfileLevel.AVCLevel42 else MediaCodecInfo.CodecProfileLevel.AVCLevel41)
+                } else null
+                try {
+                    codec.configure(tvFormat ?: format, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE)
+                } catch (e: Exception) {
+                    if (tvFormat == null) throw e
+                    Diag.log("encoder ${codec.name} refused High profile level, trying without: ${e.message}")
+                    codec.release()
+                    codec = MediaCodec.createEncoderByType(mime)
+                    codec.configure(format, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE)
+                }
+                Diag.log("encoder ${codec.name} ${w}x$h@$fps $mime ${format.getInteger(MediaFormat.KEY_BIT_RATE) / 1000} kbit/s" + (if (tvFormat != null) " High profile" else ""))
                 val surface = codec.createInputSurface()
                 codec.start()
                 return Out(w, h, fps, mime, codec, surface)
             } catch (e: Exception) {
-                Log.w("RinVM", "encoder refused ${w}x$h@$fps $mime", e)
+                Diag.log("encoder refused ${w}x$h@$fps $mime: ${e.message}")
                 codec?.release()
                 last = e
             }
@@ -144,6 +164,8 @@ class Exporter(
     fun run(): Result {
         check(project.clips.isNotEmpty()) { "Добавьте фото или видео" }
         val total = project.durationUs()
+        Diag.log("export start: $settings, clips=${project.clips.size}, duration=${total / 1000} ms, " +
+            project.clips.take(8).joinToString { "${it.width}x${it.height}${if (it.isVideo) "v" else "p"}" })
         val resolver = context.contentResolver
         val name = "Rin_" + java.text.SimpleDateFormat("yyyyMMdd_HHmmss", java.util.Locale.US).format(java.util.Date()) + ".mp4"
         val values = ContentValues().apply {
@@ -230,6 +252,7 @@ class Exporter(
             values.put(MediaStore.Video.Media.IS_PENDING, 0)
             resolver.update(uri, values, null, null)
             onProgress(1f, null)
+            Diag.log("export done\n" + try { Diag.analyze(context, uri) } catch (e: Throwable) { "analysis failed: $e" })
             val codecName = if (video.mime == MediaFormat.MIMETYPE_VIDEO_HEVC) "H.265" else "H.264"
             return Result(uri, "${video.w}×${video.h}, ${video.fps} кадр/с, $codecName\nФайл: Movies/Rin-video maker/$name")
         } finally {

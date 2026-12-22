@@ -95,7 +95,7 @@ class Renderer(private val context: Context, private val width: Int, private val
     private fun transitionProgram(def: TransitionDef): Pair<Program, FloatArray> {
         if (def.shader !in broken) {
             try { return program(def.shader) to def.params }
-            catch (e: IllegalStateException) { Log.w("RinVM", "transition ${def.id}", e); broken.add(def.shader) }
+            catch (e: IllegalStateException) { Log.w("RinVM", "transition ${def.id}", e); Diag.log("shader rejected: ${def.id}: ${e.message?.take(300)}"); broken.add(def.shader) }
         }
         return program("simple") to FloatArray(4)
     }

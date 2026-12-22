@@ -82,7 +82,10 @@ class SelfTest {
 
     private fun export(p: Project): Uri {
         val started = System.currentTimeMillis()
-        val r = Exporter(context, p, ExportSettings(480, 24, false, true)) { _, _ -> }.run()
+        val r = Exporter(context, p, ExportSettings(480, 24, false, true, tv = true)) { _, _ -> }.run()
+        val report = Diag.analyze(context, r.uri)
+        Log.i("RinTest", "diag: $report")
+        assertTrue("diag: $report", report.contains("Первый кадр читается: true") && report.contains("moov"))
         val info = inspect(r.uri)
         Log.i("RinTest", "export ${r.description} in ${System.currentTimeMillis() - started} ms, ${info.us} us, ${info.width}x${info.height}")
         assertTrue("video track", info.video)

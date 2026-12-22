@@ -61,6 +61,7 @@ class ExportService : Service() {
             if (percent != last) { last = percent; manager.notify(1, notification(percent)) }
             ExportState.post { progress = p; if (frame != null) this.frame = frame }
         }
+        Diag.init(this)
         ExportState.exporter = exporter
         val lock = getSystemService(PowerManager::class.java).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "rin:export")
         lock.acquire(3 * 60 * 60 * 1000L)
@@ -74,6 +75,7 @@ class ExportService : Service() {
                 "Отменено"
             } catch (e: Throwable) {
                 Log.e("RinVM", "export", e)
+                Diag.log("export FAILED: " + Log.getStackTraceString(e))
                 "Ошибка: ${e.message ?: e.javaClass.simpleName}"
             }
             if (lock.isHeld) lock.release()
