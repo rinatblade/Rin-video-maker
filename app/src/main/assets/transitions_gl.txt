@@ -84,7 +84,6 @@
 Природа и погода|Снежки|gl/SnowballFight|0 0 0 0|ffffff ffffff
 Природа и погода|Снежинка|gl/Snowflake|0 0 0 0|ffffff ffffff
 Природа и погода|Капля|gl/WaterDrop|0 0 0 0|ffffff ffffff
-Природа и погода|Водопад|gl/WaterfallWipe|0 0 0 0|ffffff ffffff
 Природа и погода|Окно в воде|gl/WaterWindow|0 0 0 0|ffffff ffffff
 Природа и погода|Лужа под дождём|gl/RainPuddle|0 0 0 0|ffffff ffffff
 Природа и погода|Смерч|gl/Whirlwind|0 0 0 0|ffffff ffffff
